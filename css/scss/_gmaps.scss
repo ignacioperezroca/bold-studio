@@ -16,3 +16,24 @@
 .mapContainer div, .mapContainer ul{
     float:left;
 }
+
+.g-maps {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0%;
+    bottom: 0px;
+    background-color: #eee;
+    min-height: 400px;
+}
+
+@media (min-width: 768px){
+	
+	#contact .g-maps {
+	    top: 0px;
+	    left: 0;
+	    right: 0%;
+	    bottom: 0px;
+	    min-height: 400px;
+	}
+}

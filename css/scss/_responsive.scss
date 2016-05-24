@@ -1,0 +1,18 @@
+
+/*RESPONSIVE*/
+
+@media(max-width:767px){
+}
+
+@media(min-width:768px){
+	/*CONTACT*/
+	section#contact {
+			#contactForm {
+				.social-block{
+					.col-xs-1{
+						margin-right: -20px;
+					}
+				}
+			}
+	}
+}
