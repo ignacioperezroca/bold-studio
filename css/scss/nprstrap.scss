@@ -1,0 +1,40 @@
+// 
+// Boldstudio.com.ar - Website v1.0
+// StyleSheet 1.0 - Cleaning and Migration
+// Copyright (c) 2014 BOLD STUDIO
+// Twitter Bootstrap Copyright (c) 2011-2014 Twitter, Inc.
+//
+// Special thanks and love to Twitter Bootstrap, @mdo and @fat. 
+// Designed and built by @pol_r
+
+// Core CSS
+@import "main";
+
+// Components
+@import "navbar";
+@import "tabs";
+@import "form";
+@import "slider";
+@import "accordion";
+@import "breadcrumb";
+
+// Utility classes
+@import "spaces";
+@import "fonts";
+@import "buttons";
+@import "helpers";
+@import "colors";
+
+@import "type";
+@import "strap";
+@import "slider";
+@import "animations";
+@import "transitions";
+
+@import "responsive";
+
+// Components w/ JavaScript
+@import "gmaps";
+@import "particles";
+
+

@@ -1,0 +1,61 @@
+//
+// TRANSITIONS
+// --------------------------------------------------
+
+.data{
+    -webkit-transition: all .2s ease-out;
+    -moz-transition: all .2s ease-out;
+    -o-transition: all .2s ease-out;
+    -ms-transition: all .2s ease-out;
+	transition: all .2s ease-out;
+}
+.title,
+.tag,
+.more-info{
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    -ms-transition: all 0.4s ease-in-out;
+	transition: all 0.4s ease-in-out;
+	/*-webkit-transition-delay: 200ms;
+	-o-transition-delay: 200ms;
+	transition-delay: 200ms;*/
+}
+.title{
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+	transition: all 0.3s ease-in-out;
+}
+.navbar a,
+.g-circle i,
+.mobile,
+.desktop,
+.fa-logo,
+.block-gray,
+.fa-long-arrow-left,
+.fa-long-arrow-right,
+.g-circle,
+.nav-list{
+    -webkit-transition: all 0.4s ease-in-out;
+    -moz-transition: all 0.4s ease-in-out;
+    -o-transition: all 0.4s ease-in-out;
+    -ms-transition: all 0.4s ease-in-out;
+	transition: all 0.4s ease-in-out;
+}
+#sheet-05,
+#sheet-06,
+#brand-01,
+#brand-02,
+.angle-up{
+    -webkit-transition: all 0.7s ease-in-out;
+    -moz-transition: all 0.7s ease-in-out;
+    -o-transition: all 0.7s ease-in-out;
+    -ms-transition: all 0.7s ease-in-out;
+	transition: all 0.7s ease-in-out;
+}
+//CUBIC BEZIER
+.circle-pointer,
+.circle-pointer i{
+}

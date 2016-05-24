@@ -1,0 +1,3942 @@
+@import url(http://fonts.googleapis.com/css?family=Open+Sans:400,300,700,600);
+@import url(http://fonts.googleapis.com/css?family=Titillium+Web:400,300,200,600,700,900);
+/* line 5, scss/_main.scss */
+html {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* line 8, scss/_main.scss */
+body {
+  font-family: 'Titillium Web', sans-serif;
+  color: #333333;
+  font-size: 12px;
+  font-weight: 300;
+}
+
+/* line 14, scss/_main.scss */
+a {
+  color: #ff6f02;
+}
+/* line 16, scss/_main.scss */
+a:hover {
+  color: #ff6f02;
+  text-decoration: none;
+}
+
+/* line 21, scss/_main.scss */
+.col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-xs-1, .col-xs-10, .col-xs-11, .col-xs-12, .col-xs-2, .col-xs-3, .col-xs-4, .col-xs-5, .col-xs-6, .col-xs-7, .col-xs-8, .col-xs-9 {
+  min-height: 0px;
+}
+
+/* line 29, scss/_main.scss */
+.navbar {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  z-index: 8888;
+  display: none;
+  border-radius: 0px;
+}
+/* line 40, scss/_main.scss */
+.navbar .nav-list {
+  position: relative;
+  margin: 140px 0 0px 0px;
+  opacity: 0;
+}
+/* line 44, scss/_main.scss */
+.navbar .nav-list li {
+  width: 100%;
+  height: 40px;
+  margin-top: 40px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  list-style: none;
+}
+/* line 52, scss/_main.scss */
+.navbar .nav-list li a {
+  color: white;
+}
+/* line 54, scss/_main.scss */
+.navbar .nav-list li a:hover {
+  color: #ff6f02;
+}
+/* line 58, scss/_main.scss */
+.navbar .nav-list li .g-circle {
+  display: inline-block;
+  border-radius: 50%;
+  border: solid 5px #909090;
+  color: #606060;
+  height: 60px;
+  width: 60px;
+  padding: 8px;
+  color: #fff;
+  text-align: center;
+}
+/* line 68, scss/_main.scss */
+.navbar .nav-list li .g-circle:hover {
+  color: #fff;
+  border: solid 5px #fff;
+}
+/* line 72, scss/_main.scss */
+.navbar .nav-list li .g-circle i {
+  font-size: 1.7em;
+}
+/* line 77, scss/_main.scss */
+.navbar .nav-list .g-social {
+  margin-top: -70px;
+}
+/* line 79, scss/_main.scss */
+.navbar .nav-list .g-social li {
+  display: inline;
+}
+/* line 84, scss/_main.scss */
+.navbar.open {
+  cursor: pointer;
+}
+/* line 86, scss/_main.scss */
+.navbar.open .nav-list {
+  opacity: 1;
+}
+/* line 90, scss/_main.scss */
+.navbar > div {
+  padding-top: 22px;
+  margin-top: -1px;
+}
+/* line 93, scss/_main.scss */
+.navbar > div a {
+  font-size: 18px;
+  color: #808080;
+}
+/* line 96, scss/_main.scss */
+.navbar > div a:hover {
+  color: #ff6f02;
+}
+/* line 100, scss/_main.scss */
+.navbar > div.active {
+  border-top: 1px solid #ff6f02;
+}
+/* line 102, scss/_main.scss */
+.navbar > div.active a {
+  color: #333333;
+}
+
+/* line 113, scss/_main.scss */
+.logo {
+  background: url("../img/logo@2x.png") no-repeat top left;
+  background-size: 150px 34px;
+  color: #ff6f02;
+  font-size: 34px;
+  text-indent: -9999px;
+  margin-top: -40px;
+  margin-left: 0px;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* line 124, scss/_main.scss */
+.logo-block {
+  background: url("../img/bold-square-logo.png") no-repeat top left;
+  background-size: 50px 50px;
+  color: #ff6f02;
+  font-size: 34px;
+  text-indent: -9999px;
+  margin-top: 30px;
+  margin-left: -15px;
+  opacity: 0;
+  cursor: pointer;
+}
+/* line 134, scss/_main.scss */
+.logo-block.up-index {
+  z-index: 9999;
+  position: relative;
+}
+
+/* line 143, scss/_main.scss */
+#phrase {
+  background-color: #404040;
+  color: white;
+}
+
+/* line 147, scss/_main.scss */
+.main-phrase {
+  font-size: 32px;
+  line-height: 1.2;
+  margin-bottom: 80px;
+  margin-top: 80px;
+  font-weight: 300;
+}
+
+/* line 158, scss/_main.scss */
+.circle-pointer {
+  position: absolute;
+  bottom: 25%;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 999;
+  background-color: #eee;
+  text-align: center;
+  padding: 10px;
+}
+/* line 170, scss/_main.scss */
+.circle-pointer i {
+  color: #404040;
+  font-size: 2.8em;
+}
+/* line 174, scss/_main.scss */
+.circle-pointer:active {
+  background: white;
+  box-shadow: 0 7px 15px rgba(0, 0, 0, 0.35);
+}
+
+/* line 179, scss/_main.scss */
+#main {
+  position: relative;
+  min-height: 600px;
+}
+/* line 182, scss/_main.scss */
+#main .main-logo {
+  position: absolute;
+  text-indent: -9999px;
+  width: 300px;
+  height: 314px;
+  background: url("../img/main-logo.png") no-repeat top left;
+  background-size: 300px auto;
+  color: #ff6f02;
+  font-size: 34px;
+  text-indent: -9999px;
+  top: 46%;
+  left: 50%;
+  margin-left: -150px;
+  margin-top: -60px;
+}
+/* line 197, scss/_main.scss */
+#main .main-wethink {
+  background: url("../img/main-wethink.png") no-repeat top left;
+  background-size: 300px 90px;
+  font-size: 34px;
+  text-indent: -9999px;
+  width: 300px;
+  height: 100px;
+  position: absolute;
+  top: 46%;
+  left: 50%;
+  margin-left: -150px;
+  margin-top: 50px;
+}
+/* line 210, scss/_main.scss */
+#main .main-left {
+  background: url("../img/main-left.png") no-repeat top left;
+  background-size: 240px 240px;
+  font-size: 34px;
+  width: 240px;
+  height: 240px;
+  position: absolute;
+  top: 27%;
+  left: 160px;
+  margin-left: -150px;
+  margin-top: 50px;
+  opacity: 0;
+}
+/* line 223, scss/_main.scss */
+#main .main-right {
+  background: url("../img/main-right.png") no-repeat top left;
+  background-size: 240px 240px;
+  font-size: 34px;
+  width: 240px;
+  height: 240px;
+  position: absolute;
+  top: 27%;
+  right: 10px;
+  margin-left: -150px;
+  margin-top: 50px;
+  opacity: 0;
+}
+
+@media (min-width: 768px) {
+  /* line 239, scss/_main.scss */
+  .circle-pointer {
+    bottom: 15%;
+  }
+
+  /* line 242, scss/_main.scss */
+  #main {
+    min-height: 700px;
+  }
+  /* line 244, scss/_main.scss */
+  #main .main-logo {
+    width: 380px;
+    background-size: 380px auto;
+    margin-left: -190px;
+    margin-top: -60px;
+  }
+  /* line 252, scss/_main.scss */
+  #main .main-left {
+    opacity: 1;
+  }
+  /* line 255, scss/_main.scss */
+  #main .main-right {
+    opacity: 1;
+  }
+}
+/* line 264, scss/_main.scss */
+#contact {
+  min-height: 750px;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+/* line 269, scss/_main.scss */
+#contact .g-contact {
+  text-align: center;
+  position: absolute;
+  top: 0px;
+  left: 0%;
+  right: 0;
+  bottom: 0px;
+  background-color: #f2f2f2;
+  min-height: 750px;
+  padding: 0px 0 30px;
+}
+/* line 279, scss/_main.scss */
+#contact .g-contact .g-title {
+  font-weight: bold;
+  font-size: 23px;
+  text-transform: uppercase;
+  margin-top: -10px;
+  margin-bottom: 25px;
+}
+/* line 285, scss/_main.scss */
+#contact .g-contact .g-title.more {
+  margin-top: 10%;
+  text-transform: initial;
+}
+/* line 290, scss/_main.scss */
+#contact .g-contact .g-logo {
+  background: url("../img/logo@2x-white.png") no-repeat top left;
+  background-size: 185px 44px;
+  color: #ff6f02;
+  font-size: 34px;
+  text-indent: -9999px;
+  height: 44px;
+  width: 185px;
+  margin: 0px auto 0;
+}
+/* line 300, scss/_main.scss */
+#contact .g-contact .g-hr {
+  margin-top: 20px;
+  width: 60%;
+  border-top: 2px solid #b3b3b3;
+}
+/* line 305, scss/_main.scss */
+#contact .g-contact .phrase {
+  font-weight: normal;
+  font-size: 21px;
+  margin-top: 40px;
+}
+/* line 310, scss/_main.scss */
+#contact .g-contact .stretching-btn {
+  position: absolute;
+  top: 44%;
+  right: 45%;
+  left: 45%;
+  background-color: black;
+  font-size: 1px;
+  line-height: 40px;
+  font-weight: 800;
+  letter-spacing: .05em;
+  color: white;
+  opacity: 0;
+  -o-transition: all .2s ease-out;
+  transition: all .2s ease-out;
+  -webkit-transform: scale(0.28, 0.05);
+  transform: scale(0.28, 0.05);
+  -webkit-transition-delay: 0s;
+  transition-delay: 0s;
+  text-align: center;
+}
+/* line 330, scss/_main.scss */
+#contact .g-contact .g-circle {
+  display: inline-block;
+  border-radius: 50%;
+  border: solid 3px #606060;
+  color: #606060;
+  height: 43px;
+  width: 43px;
+  padding: 6px;
+}
+/* line 339, scss/_main.scss */
+#contact .g-contact .g-circle:hover i {
+  color: #101010;
+}
+/* line 345, scss/_main.scss */
+#contact .g-maps {
+  position: absolute;
+  top: 850px;
+  left: 0;
+  right: 0%;
+  bottom: 0px;
+  background-color: #eee;
+  min-height: 600px;
+}
+/* line 353, scss/_main.scss */
+#contact .g-maps iframe {
+  width: 100%;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  /* line 361, scss/_main.scss */
+  #contact {
+    min-height: 800px;
+  }
+  /* line 363, scss/_main.scss */
+  #contact .g-contact {
+    top: 0px;
+    left: 0%;
+    right: 0;
+    bottom: 0px;
+    min-height: 800px;
+    padding: 30px;
+  }
+  /* line 371, scss/_main.scss */
+  #contact .g-maps {
+    top: 0px;
+    left: 0;
+    right: 0%;
+    bottom: 0px;
+    min-height: 800px;
+  }
+}
+@media (min-width: 992px) {
+  /* line 382, scss/_main.scss */
+  #contact .g-contact {
+    padding: 30px;
+  }
+}
+@media (min-width: 1200px) {
+  /* line 389, scss/_main.scss */
+  #contact .g-contact {
+    padding: 80px 100px 20px;
+  }
+  /* line 392, scss/_main.scss */
+  #contact .parallax-copyright .the-copyright {
+    padding: 0px 15px;
+  }
+}
+/* line 401, scss/_main.scss */
+.kib-form {
+  background-color: #ffffff;
+}
+/* line 403, scss/_main.scss */
+.kib-form .kib-top {
+  background-color: #404040;
+  padding: 20px;
+}
+/* line 407, scss/_main.scss */
+.kib-form .kib-panel {
+  padding: 35px 25px 30px;
+}
+/* line 410, scss/_main.scss */
+.kib-form .kib-panel .form-group .btn.btn-primary {
+  margin-top: 65px;
+}
+
+/* line 419, scss/_main.scss */
+footer {
+  color: white;
+  background-color: #404040;
+  font-size: 20px;
+}
+/* line 424, scss/_main.scss */
+footer .container-fluid .the-copyright {
+  padding: 30px 15px;
+}
+
+/* line 429, scss/_main.scss */
+.parallax-copyright {
+  font-size: 12px;
+  text-align: center;
+  width: 100%;
+  height: 73px;
+  margin-top: 30px;
+}
+/* line 435, scss/_main.scss */
+.parallax-copyright .the-copyright {
+  padding: 30px 15px;
+}
+
+/* line 439, scss/_main.scss */
+.hr-gray {
+  margin-top: 0px;
+  margin-bottom: 0px;
+  margin-left: -15px;
+  margin-right: -15px;
+  border: 0;
+  border-top: 1px solid #eee;
+}
+
+/* line 452, scss/_main.scss */
+.container-fluid [class*="col"] {
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+/* line 457, scss/_main.scss */
+.work-item {
+  overflow: hidden;
+}
+/* line 459, scss/_main.scss */
+.work-item img {
+  max-width: 100%;
+  width: 100%;
+}
+/* line 463, scss/_main.scss */
+.work-item .data {
+  position: absolute;
+  top: 0px;
+  bottom: 0;
+  left: 0px;
+  right: 0px;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 200px 20px 0px;
+}
+/* line 472, scss/_main.scss */
+.work-item .data .title {
+  font-size: 30px;
+  opacity: 1;
+}
+/* line 476, scss/_main.scss */
+.work-item .data .tags {
+  font-size: 15px;
+  opacity: 1;
+}
+/* line 480, scss/_main.scss */
+.work-item .data .more-info {
+  opacity: 0;
+  position: absolute;
+  z-index: 9999;
+  top: 50%;
+  right: 20%;
+  left: 20%;
+  /*box-shadow: 0 0 1px #eee;*/
+  text-transform: uppercase;
+  font-size: 15px;
+  color: #fff;
+  border: solid 2px white;
+  border: solid 2px rgba(255, 255, 255, 0.8);
+}
+/* line 493, scss/_main.scss */
+.work-item .data .more-info:hover {
+  border: solid 2px white;
+  border: solid 2px white;
+}
+/* line 498, scss/_main.scss */
+.work-item .data .stretching {
+  position: absolute;
+  top: 54%;
+  right: 20%;
+  left: 20%;
+  background-color: #FFF;
+  font-size: 1px;
+  line-height: 40px;
+  font-weight: 600;
+  letter-spacing: .05em;
+  color: #263238;
+  -o-transition: all .2s ease-out;
+  transition: all .2s ease-out;
+  -webkit-transform: scale(0.28, 0.05);
+  transform: scale(0.28, 0.05);
+  -webkit-transition-delay: 0s;
+  transition-delay: 0s;
+  text-align: center;
+}
+/* line 517, scss/_main.scss */
+.work-item .data .mobile {
+  position: absolute;
+  bottom: 21.45%;
+  left: 15%;
+  right: 0%;
+}
+/* line 523, scss/_main.scss */
+.work-item .data .desktop {
+  position: absolute;
+  bottom: 23%;
+  left: 0%;
+  right: 15%;
+}
+/* line 529, scss/_main.scss */
+.work-item .data .fa-logo {
+  position: absolute;
+  top: 25%;
+  left: 15%;
+  right: 15%;
+}
+/* line 534, scss/_main.scss */
+.work-item .data .fa-logo .fa-7x {
+  font-size: 7em;
+}
+/* line 537, scss/_main.scss */
+.work-item .data .fa-logo i > img {
+  width: 150px;
+}
+/* line 542, scss/_main.scss */
+.work-item .data.amarula .fa-logo {
+  top: 8%;
+}
+/* line 544, scss/_main.scss */
+.work-item .data.amarula .fa-logo img {
+  width: 150px;
+}
+/* line 550, scss/_main.scss */
+.work-item .data.cepaf .fa-logo {
+  top: 20%;
+}
+/* line 552, scss/_main.scss */
+.work-item .data.cepaf .fa-logo img {
+  width: 100px;
+}
+/* line 559, scss/_main.scss */
+.work-item .data.crescenti .fa-logo img {
+  width: 250px;
+}
+/* line 565, scss/_main.scss */
+.work-item .data.vision .fa-logo {
+  top: 20%;
+}
+/* line 567, scss/_main.scss */
+.work-item .data.vision .fa-logo img {
+  width: 100px;
+}
+/* line 574, scss/_main.scss */
+.work-item:hover .data {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+/* line 576, scss/_main.scss */
+.work-item:hover .data .title {
+  opacity: 0;
+}
+/* line 579, scss/_main.scss */
+.work-item:hover .data .tags {
+  opacity: 0;
+}
+/* line 582, scss/_main.scss */
+.work-item:hover .data .more-info {
+  opacity: 1;
+}
+/* line 585, scss/_main.scss */
+.work-item:hover .data .stretching {
+  font-size: 13px;
+  -webkit-transform: scale(1, 1);
+  transform: scale(1, 1);
+  -webkit-transition-delay: .2s;
+  transition-delay: .2s;
+  top: 45%;
+  right: 20%;
+  left: 20%;
+}
+/* line 596, scss/_main.scss */
+.work-item:hover .data .mobile,
+.work-item:hover .data .desktop {
+  opacity: 0;
+  bottom: 0%;
+}
+/* line 600, scss/_main.scss */
+.work-item:hover .data .fa-logo {
+  opacity: 0;
+  top: -1%;
+}
+
+/*RESPONSIVE*/
+@media (min-width: 768px) {
+  /* line 614, scss/_main.scss */
+  .work-item .data.amarula .fa-logo img {
+    width: 200px;
+  }
+  /* line 627, scss/_main.scss */
+  .work-item .data.crescenti .fa-logo img {
+    width: 150px;
+  }
+}
+/* line 646, scss/_main.scss */
+.copyright {
+  color: #cccccc;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+/* line 651, scss/_main.scss */
+.copyright.right-offset {
+  position: absolute;
+  left: -200px;
+}
+/* line 654, scss/_main.scss */
+.copyright.right-offset .fa {
+  font-size: 1.5em;
+  margin: 0 3px;
+  padding-left: 5px;
+}
+
+/* line 662, scss/_main.scss */
+#container-fluid .copyright {
+  margin-top: -60px;
+}
+
+/* line 666, scss/_main.scss */
+section#flat {
+  background-color: #f2f2f2;
+  font-family: 'Open Sans', sans-serif;
+}
+/* line 669, scss/_main.scss */
+section#flat .flat-img {
+  text-align: center;
+}
+/* line 671, scss/_main.scss */
+section#flat .flat-img img {
+  display: initial;
+}
+
+/* line 676, scss/_main.scss */
+#flat-img {
+  position: relative;
+  right: -20%;
+  /*transform:rotateY(180deg);*/
+}
+
+/* line 681, scss/_main.scss */
+#sheet-01 {
+  opacity: 0;
+  left: -10px;
+}
+
+/* line 685, scss/_main.scss */
+#sheet-02 {
+  opacity: 0;
+  right: -10px;
+}
+
+/* line 689, scss/_main.scss */
+#sheet-03 {
+  opacity: 0;
+  left: -10px;
+}
+
+/* line 693, scss/_main.scss */
+#sheet-04 {
+  opacity: 0;
+  right: -10px;
+}
+
+/* line 697, scss/_main.scss */
+#sheet-05 {
+  opacity: 0;
+  left: -10px;
+}
+
+/* line 701, scss/_main.scss */
+#sheet-06 {
+  opacity: 0;
+  right: -10px;
+}
+
+/* line 705, scss/_main.scss */
+#brand-01 {
+  position: relative;
+  opacity: 0;
+  left: -10px;
+}
+
+/* line 710, scss/_main.scss */
+#brand-02 {
+  position: relative;
+  opacity: 0;
+  right: -10px;
+}
+
+/* line 718, scss/_main.scss */
+section#sheets-01,
+section#sheets-02,
+section#sheets-03 {
+  font-family: 'Open Sans', sans-serif;
+}
+/* line 720, scss/_main.scss */
+section#sheets-01 .flat-img,
+section#sheets-02 .flat-img,
+section#sheets-03 .flat-img {
+  text-align: center;
+  opacity: 0;
+}
+/* line 723, scss/_main.scss */
+section#sheets-01 .flat-img img,
+section#sheets-02 .flat-img img,
+section#sheets-03 .flat-img img {
+  display: initial;
+}
+
+/*#brand{
+	background-color: #f2f2f2;
+	.wrap-content{
+		position: absolute;
+		bottom: -300px;
+	}
+}*/
+/* line 735, scss/_main.scss */
+#brand-fluid {
+  height: 310px;
+  overflow: hidden;
+}
+/* line 738, scss/_main.scss */
+#brand-fluid .wrap-content {
+  position: absolute;
+  bottom: -350px;
+  opacity: 0;
+}
+/* line 743, scss/_main.scss */
+#brand-fluid .wrap {
+  position: absolute;
+  left: -350px;
+  top: 307px;
+  opacity: 0;
+}
+/* line 749, scss/_main.scss */
+#brand-fluid .copyright {
+  color: #cccccc;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: -60px;
+  margin-bottom: 30px;
+}
+/* line 755, scss/_main.scss */
+#brand-fluid .copyright.right-offset {
+  position: absolute;
+  left: -200px;
+}
+/* line 758, scss/_main.scss */
+#brand-fluid .copyright.right-offset .angle-up {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  border-color: #eee;
+  border-radius: 50%;
+  text-align: center;
+  opacity: 0;
+  bottom: -100;
+}
+/* line 767, scss/_main.scss */
+#brand-fluid .copyright.right-offset .angle-up .fa {
+  font-size: 1.4em;
+  margin: 2px 3px 0;
+  padding-left: 1px;
+  opacity: 1;
+}
+/* line 777, scss/_main.scss */
+#brand-fluid .copyright:hover.right-offset .angle-up {
+  opacity: 1;
+  border-color: #eee;
+  bottom: 0;
+}
+
+/* line 788, scss/_main.scss */
+#share .tw,
+#share .fb {
+  margin-left: 5px;
+  color: #ff6f02;
+}
+/* line 791, scss/_main.scss */
+#share .tw .angle-up,
+#share .fb .angle-up {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  background-color: transparent;
+  border-radius: 50%;
+  text-align: center;
+  bottom: -100px;
+}
+/* line 799, scss/_main.scss */
+#share .tw .angle-up .fa,
+#share .fb .angle-up .fa {
+  font-size: 1.4em;
+  margin: 6px 3px 0;
+  padding-left: 1px;
+}
+/* line 806, scss/_main.scss */
+#share .tw:hover .angle-up,
+#share .fb:hover .angle-up {
+  background-color: #eee;
+}
+/* line 811, scss/_main.scss */
+#share #share-on {
+  top: 103px;
+  width: 170px;
+}
+/* line 819, scss/_main.scss */
+#share .stretching-btn {
+  position: absolute;
+  top: 54%;
+  right: 70%;
+  left: 20%;
+  background-color: black;
+  font-size: 1px;
+  line-height: 40px;
+  font-weight: 800;
+  letter-spacing: .05em;
+  color: white;
+  opacity: 0;
+  -o-transition: all .2s ease-out;
+  transition: all .2s ease-out;
+  -webkit-transform: scale(0.28, 0.05);
+  transform: scale(0.28, 0.05);
+  -webkit-transition-delay: 0s;
+  transition-delay: 0s;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  /* line 845, scss/_main.scss */
+  #share #share-on {
+    top: 23px;
+  }
+}
+/* line 852, scss/_main.scss */
+#work .block-gray {
+  background-color: #f2f2f2;
+  color: #404040;
+  min-height: 110px;
+}
+/* line 856, scss/_main.scss */
+#work .block-gray.left {
+  text-align: right;
+  padding: 30px 15px 5px 0px;
+}
+/* line 860, scss/_main.scss */
+#work .block-gray.right {
+  text-align: left;
+  padding: 30px 0px 5px 15px;
+}
+/* line 866, scss/_main.scss */
+#work .block-gray.left .fa-long-arrow-left, #work .block-gray.right .fa-long-arrow-left {
+  position: absolute;
+  top: 35%;
+  left: 10%;
+}
+/* line 871, scss/_main.scss */
+#work .block-gray.left .fa-long-arrow-right, #work .block-gray.right .fa-long-arrow-right {
+  position: absolute;
+  top: 35%;
+  right: 10%;
+}
+/* line 878, scss/_main.scss */
+#work .block-gray.left .negative .next,
+#work .block-gray.left .negative .the-work, #work .block-gray.right .negative .next,
+#work .block-gray.right .negative .the-work {
+  font-size: 18px;
+  color: #808080;
+}
+/* line 882, scss/_main.scss */
+#work .block-gray.left .negative .client, #work .block-gray.right .negative .client {
+  font-size: 23px;
+  color: #404040;
+}
+/* line 888, scss/_main.scss */
+#work .block-gray.left .negative .next,
+#work .block-gray.left .negative .client,
+#work .block-gray.left .negative .the-work, #work .block-gray.right .negative .next,
+#work .block-gray.right .negative .client,
+#work .block-gray.right .negative .the-work {
+  margin-top: 10px;
+  line-height: 1.2;
+  display: none;
+}
+/* line 893, scss/_main.scss */
+#work .block-gray.left .negative .next, #work .block-gray.right .negative .next {
+  display: block;
+}
+/* line 895, scss/_main.scss */
+#work .block-gray.left .negative .next.visible-xs, #work .block-gray.right .negative .next.visible-xs {
+  font-size: 22px;
+}
+/* line 900, scss/_main.scss */
+#work .block-gray.left .preview, #work .block-gray.right .preview {
+  display: none;
+}
+/* line 902, scss/_main.scss */
+#work .block-gray.left .preview img, #work .block-gray.right .preview img {
+  width: 120px;
+  height: 120px;
+}
+/* line 906, scss/_main.scss */
+#work .block-gray.left .preview .img-left, #work .block-gray.right .preview .img-left {
+  margin: 0px -140px 0 0;
+}
+/* line 909, scss/_main.scss */
+#work .block-gray.left .preview .img-right, #work .block-gray.right .preview .img-right {
+  margin: 0px 0 0 -140px;
+}
+
+@media (min-width: 768px) {
+  /* line 919, scss/_main.scss */
+  #work .block-gray {
+    min-height: 170px;
+  }
+  /* line 923, scss/_main.scss */
+  #work .block-gray.left .fa-long-arrow-left, #work .block-gray.right .fa-long-arrow-left {
+    position: absolute;
+    top: 50%;
+    left: 80%;
+    font-size: 4.5em;
+  }
+  /* line 929, scss/_main.scss */
+  #work .block-gray.left .fa-long-arrow-right, #work .block-gray.right .fa-long-arrow-right {
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    font-size: 4.5em;
+  }
+  /* line 935, scss/_main.scss */
+  #work .block-gray.left .negative, #work .block-gray.right .negative {
+    position: relative;
+    margin-top: -120px;
+    left: 0%;
+  }
+  /* line 939, scss/_main.scss */
+  #work .block-gray.left .negative .next, #work .block-gray.right .negative .next {
+    display: block;
+    font-size: 24px;
+    position: absolute;
+    top: 50px;
+  }
+  /* line 946, scss/_main.scss */
+  #work .block-gray.left:hover, #work .block-gray.right:hover {
+    background-color: #E4E4E4;
+  }
+  /* line 948, scss/_main.scss */
+  #work .block-gray.left:hover .fa-long-arrow-left, #work .block-gray.right:hover .fa-long-arrow-left {
+    left: 70%;
+  }
+  /* line 951, scss/_main.scss */
+  #work .block-gray.left:hover .fa-long-arrow-right, #work .block-gray.right:hover .fa-long-arrow-right {
+    left: 10%;
+  }
+  /* line 955, scss/_main.scss */
+  #work .block-gray.left .preview, #work .block-gray.right .preview {
+    display: block;
+  }
+  /* line 959, scss/_main.scss */
+  #work .block-gray.left {
+    text-align: right;
+    padding: 25px 165px 25px 0px;
+  }
+  /* line 962, scss/_main.scss */
+  #work .block-gray.left .next {
+    right: 10px;
+  }
+  /* line 966, scss/_main.scss */
+  #work .block-gray.right {
+    text-align: left;
+    padding: 25px 0px 25px 165px;
+  }
+  /* line 969, scss/_main.scss */
+  #work .block-gray.right .left {
+    right: 10px;
+  }
+}
+@media (min-width: 992px) {
+  /* line 982, scss/_main.scss */
+  #work .block-gray.left .fa-long-arrow-left, #work .block-gray.right .fa-long-arrow-left {
+    position: absolute;
+    top: 2%;
+    right: 195px;
+    left: inherit;
+    font-size: 3em;
+  }
+  /* line 989, scss/_main.scss */
+  #work .block-gray.left .fa-long-arrow-right, #work .block-gray.right .fa-long-arrow-right {
+    position: absolute;
+    top: 2%;
+    left: 155px;
+    font-size: 3em;
+  }
+  /* line 998, scss/_main.scss */
+  #work .block-gray.left .negative .next,
+  #work .block-gray.left .negative .client,
+  #work .block-gray.left .negative .the-work, #work .block-gray.right .negative .next,
+  #work .block-gray.right .negative .client,
+  #work .block-gray.right .negative .the-work {
+    margin-top: 10px;
+    line-height: 1.2;
+    display: block;
+  }
+  /* line 1003, scss/_main.scss */
+  #work .block-gray.left .negative .next, #work .block-gray.right .negative .next {
+    display: inline-block;
+    font-size: 18px;
+    position: inherit;
+    top: 0px;
+  }
+  /* line 1010, scss/_main.scss */
+  #work .block-gray.left:hover, #work .block-gray.right:hover {
+    background-color: #E4E4E4;
+  }
+  /* line 1012, scss/_main.scss */
+  #work .block-gray.left:hover .fa-long-arrow-left, #work .block-gray.right:hover .fa-long-arrow-left {
+    right: 225px;
+    font-size: 3em;
+    left: inherit;
+  }
+  /* line 1017, scss/_main.scss */
+  #work .block-gray.left:hover .fa-long-arrow-right, #work .block-gray.right:hover .fa-long-arrow-right {
+    left: 185px;
+    font-size: 3em;
+  }
+}
+/* line 1027, scss/_main.scss */
+#works {
+  background-color: #323333;
+}
+
+/* line 1031, scss/_main.scss */
+.col-xs-12.col-width {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/*NAVBAR*/
+/* line 4, scss/_navbar.scss */
+nav.navbar.navbar-fixed-top {
+  border-color: transparent;
+  background-color: #fff;
+  height: 50px;
+}
+/* line 9, scss/_navbar.scss */
+nav a {
+  font-family: GothamLt;
+}
+/* line 13, scss/_navbar.scss */
+nav .navbar-header .search-button {
+  display: block;
+  padding: 10px 0;
+  float: right;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+/* line 19, scss/_navbar.scss */
+nav .navbar-header .search-button i.fa-search {
+  color: #F7941E;
+  font-size: 1.5em;
+}
+/* line 25, scss/_navbar.scss */
+nav .navbar-header .search-button:hover i.fa-search, nav .navbar-header .search-button:active i.fa-search {
+  color: #404040;
+}
+/* line 30, scss/_navbar.scss */
+nav .navbar-header .navbar-toggle {
+  position: relative;
+  float: left;
+  padding: 10px 5px;
+  margin-left: 10px;
+  margin-right: 10px;
+  margin-bottom: 8px;
+  border: none;
+  border-radius: 0;
+}
+/* line 39, scss/_navbar.scss */
+nav .navbar-header .navbar-toggle .icon-bar {
+  display: block;
+  width: 25px;
+  height: 2px;
+  border-radius: 1px;
+  background-color: #404040;
+}
+/* line 47, scss/_navbar.scss */
+nav .navbar-header .navbar-toggle:hover, nav .navbar-header .navbar-toggle:focus {
+  background-color: transparent !important;
+}
+/* line 49, scss/_navbar.scss */
+nav .navbar-header .navbar-toggle:hover .icon-bar, nav .navbar-header .navbar-toggle:focus .icon-bar {
+  background-color: #404040;
+}
+/* line 54, scss/_navbar.scss */
+nav .navbar-header .navbar-brand {
+  padding: 8px 0px;
+}
+/* line 56, scss/_navbar.scss */
+nav .navbar-header .navbar-brand img {
+  width: 130px;
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  margin-left: -65px;
+}
+/* line 63, scss/_navbar.scss */
+nav .navbar-header .navbar-brand .logo-min {
+  width: 40px;
+  height: 35px;
+  position: absolute;
+  top: initial;
+  left: 50%;
+  margin-left: -15px;
+}
+/* line 73, scss/_navbar.scss */
+nav #navbar {
+  display: none;
+}
+/* line 75, scss/_navbar.scss */
+nav #navbar .navbar-nav {
+  margin: 0px -15px;
+}
+/* line 77, scss/_navbar.scss */
+nav #navbar .navbar-nav li {
+  margin-left: 15px;
+}
+/* line 79, scss/_navbar.scss */
+nav #navbar .navbar-nav li:nth-child(1) {
+  margin-left: 0px;
+}
+/* line 82, scss/_navbar.scss */
+nav #navbar .navbar-nav li a {
+  font-size: 14px;
+}
+/* line 84, scss/_navbar.scss */
+nav #navbar .navbar-nav li a:hover {
+  background-color: transparent;
+}
+/* line 89, scss/_navbar.scss */
+nav #navbar .navbar-nav li.active > a {
+  font-family: GothamMd;
+  border-bottom: 3px solid #F7941E;
+}
+/* line 94, scss/_navbar.scss */
+nav #navbar .search-button {
+  display: block;
+  padding: 12px 0;
+  float: right;
+  margin-left: 15px;
+}
+/* line 99, scss/_navbar.scss */
+nav #navbar .search-button i.fa-search {
+  color: #F7941E;
+  font-size: 1.6em;
+}
+/* line 105, scss/_navbar.scss */
+nav #navbar .search-button:hover i.fa-search, nav #navbar .search-button:active i.fa-search {
+  color: #404040;
+}
+/* line 110, scss/_navbar.scss */
+nav #navbar .random-button {
+  padding: 13px 0 10px;
+  float: right;
+}
+/* line 113, scss/_navbar.scss */
+nav #navbar .random-button i {
+  color: #cacaca;
+  font-size: 1.2em;
+  margin: 0 5px;
+}
+/* line 117, scss/_navbar.scss */
+nav #navbar .random-button i:hover, nav #navbar .random-button i:focus, nav #navbar .random-button i:active {
+  color: #404040;
+}
+/* line 123, scss/_navbar.scss */
+nav #navbar .random-button:hover i.fa-search, nav #navbar .random-button:active i.fa-search {
+  color: #404040;
+}
+
+/* line 131, scss/_navbar.scss */
+#wrapper {
+  padding-left: 0;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+}
+/* line 137, scss/_navbar.scss */
+#wrapper #search-wrapper {
+  z-index: 1000;
+  position: fixed;
+  left: 250px;
+  top: 50px;
+  height: 0;
+  width: 100%;
+  margin-left: -250px;
+  overflow: hidden;
+  background: #F7941E;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+  -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+  -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+}
+/* line 155, scss/_navbar.scss */
+#wrapper .search-closebox {
+  position: fixed;
+  top: 100px;
+  bottom: 0px;
+  right: 0px;
+  left: 0px;
+  background-color: transparent;
+  display: none;
+  z-index: 1030;
+}
+/* line 165, scss/_navbar.scss */
+#wrapper #sidebar-wrapper {
+  z-index: 99;
+  position: fixed;
+  left: 200px;
+  top: 50px;
+  bottom: 0px;
+  width: 0;
+  margin-left: -200px;
+  overflow: hidden;
+  background: #191919;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+}
+/* line 179, scss/_navbar.scss */
+#wrapper #sidebar-wrapper .sidebar-nav {
+  margin-top: 20px;
+  padding: 0;
+}
+/* line 182, scss/_navbar.scss */
+#wrapper #sidebar-wrapper .sidebar-nav li {
+  text-indent: 20px;
+}
+/* line 184, scss/_navbar.scss */
+#wrapper #sidebar-wrapper .sidebar-nav li a {
+  display: block;
+  text-decoration: none;
+  color: #eee;
+  padding: 12px 0px 10px;
+  font-family: GothamBk;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+/* line 193, scss/_navbar.scss */
+#wrapper #sidebar-wrapper .sidebar-nav li a:hover {
+  text-decoration: none;
+  background: black;
+}
+/* line 201, scss/_navbar.scss */
+#wrapper .sidebar-closebox {
+  position: fixed;
+  top: 60px;
+  bottom: 0px;
+  right: 0px;
+  left: 0px;
+  background-color: transparent;
+  display: none;
+  z-index: 99;
+}
+/* line 212, scss/_navbar.scss */
+#wrapper.toggled #search-wrapper {
+  height: 46px;
+}
+/* line 215, scss/_navbar.scss */
+#wrapper.toggled .search-closebox {
+  display: block;
+}
+/* line 220, scss/_navbar.scss */
+#wrapper.sidebar-toggle #sidebar-wrapper {
+  width: 200px;
+}
+/* line 223, scss/_navbar.scss */
+#wrapper.sidebar-toggle #sidebar-wrapper {
+  width: 200px;
+  -webkit-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+  -moz-box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+  box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.3);
+}
+/* line 229, scss/_navbar.scss */
+#wrapper.sidebar-toggle #sidebar-closebox {
+  left: 200px;
+  display: block;
+}
+
+/*tabs*/
+/* line 5, scss/_tabs.scss */
+.galery-tabs > li {
+  background: white url(../img/ui/bg-tab-shadow.png) bottom left repeat-x;
+  margin: 0px 2px -1px 2px;
+}
+/* line 9, scss/_tabs.scss */
+.galery-tabs > a {
+  margin-right: 0px;
+  padding: 10px;
+  font-size: 12px;
+}
+/* line 14, scss/_tabs.scss */
+.galery-tabs .nav {
+  margin-left: -15px;
+}
+/* line 17, scss/_tabs.scss */
+.galery-tabs .nav > li:nth-child(2) a {
+  border-right: 15px solid #fff;
+}
+/* line 22, scss/_tabs.scss */
+.galery-tabs .nav > li > a:hover {
+  border: 1px solid transpared;
+}
+/* line 25, scss/_tabs.scss */
+.galery-tabs .nav > li > a {
+  text-transform: uppercase;
+  padding: 15px 100px;
+  color: #404040;
+  background-color: transparent;
+  border-left: 15px solid #fff;
+  border-bottom: 1px solid #fff;
+  border-top: 1px solid #fff;
+  margin-right: 0px;
+}
+/* line 39, scss/_tabs.scss */
+.galery-tabs li.active a {
+  color: #fff;
+  background-color: #39414C;
+}
+/* line 45, scss/_tabs.scss */
+.galery-tabs li.active a:hover,
+.galery-tabs li.active a:focus,
+.galery-tabs li.active a:visited {
+  color: #fff;
+  background-color: #39414C;
+  border-left: 15px solid #fff;
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+}
+
+/*FORM*/
+/* line 4, scss/_form.scss */
+.form-group {
+  margin-bottom: 0px;
+}
+
+/* line 7, scss/_form.scss */
+.form-control {
+  border: 1px solid #ddd;
+}
+/* line 9, scss/_form.scss */
+.form-control:focus {
+  border-color: #909090;
+}
+/* line 12, scss/_form.scss */
+.form-control:hover {
+  border-color: #ccc;
+}
+
+/* line 16, scss/_form.scss */
+.search-form {
+  padding: 0px 5px;
+}
+/* line 18, scss/_form.scss */
+.search-form input {
+  height: 40px;
+  width: 100%;
+  padding: 0px 15px;
+  font-size: 18px;
+  border: none;
+}
+
+/* line 27, scss/_form.scss */
+.subscribe-form > a {
+  position: absolute;
+  top: 2px;
+  right: 35px;
+  z-index: 9999;
+}
+/* line 32, scss/_form.scss */
+.subscribe-form > a i {
+  font-size: 1.5em;
+}
+/* line 34, scss/_form.scss */
+.subscribe-form > a i:hover {
+  color: #000;
+}
+/* line 40, scss/_form.scss */
+.subscribe-form:hover .fa.fa-square {
+  color: #ccc;
+}
+
+/* line 6, scss/_slider.scss */
+.carousel-indicators li {
+  border: 1px solid transparent;
+  background-color: #eee;
+}
+/* line 12, scss/_slider.scss */
+.carousel-indicators li:active, .carousel-indicators li:hover, .carousel-indicators li:focus, .carousel-indicators li:visited {
+  background-color: #909090;
+  border: 1px solid transparent;
+}
+/* line 20, scss/_slider.scss */
+.carousel-indicators .active,
+.carousel-indicators .hover,
+.carousel-indicators .focus,
+.carousel-indicators .visited {
+  background-color: #909090;
+  border: 1px solid #909090;
+}
+
+/* line 5, scss/_accordion.scss */
+.accordion-title {
+  font-family: "GothamBold", sans-serif;
+  font-size: 19px;
+  color: #f2851e;
+}
+
+/* line 10, scss/_accordion.scss */
+.accordion-subtitle {
+  font-family: "GothamBold", sans-serif;
+  font-size: 16px;
+}
+
+/* line 15, scss/_accordion.scss */
+#accordion .main-paragraph {
+  font-size: 17px;
+}
+/* line 18, scss/_accordion.scss */
+#accordion .panel-body {
+  padding: 0px 20px 30px;
+}
+/* line 21, scss/_accordion.scss */
+#accordion .panel-group .panel-heading + .panel-collapse > .panel-body {
+  border: none;
+}
+/* line 24, scss/_accordion.scss */
+#accordion .panel {
+  border: none;
+  border-radius: 0px;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+/* line 30, scss/_accordion.scss */
+#accordion .panel-heading {
+  padding: 0px 0px;
+}
+/* line 32, scss/_accordion.scss */
+#accordion .panel-heading h4 {
+  margin-bottom: 0;
+  font-family: GothamBold;
+  font-size: 18px;
+}
+/* line 37, scss/_accordion.scss */
+#accordion .panel-heading .icon-box {
+  position: absolute;
+  right: 20px;
+  z-index: 999;
+  top: 15px;
+  border-left: 1px solid #ddd;
+  padding: 0 0 0 15px;
+}
+/* line 44, scss/_accordion.scss */
+#accordion .panel-heading .icon-box i {
+  font-size: 1.5em;
+  color: #f2851e;
+}
+/* line 50, scss/_accordion.scss */
+#accordion .panel-heading [aria-expanded="true"] {
+  background-color: #f2851e;
+}
+/* line 52, scss/_accordion.scss */
+#accordion .panel-heading [aria-expanded="true"] .icon-box {
+  border-left: 1px solid #fff;
+}
+/* line 54, scss/_accordion.scss */
+#accordion .panel-heading [aria-expanded="true"] .icon-box i {
+  color: #fff;
+}
+/* line 59, scss/_accordion.scss */
+#accordion .panel-box {
+  border-bottom: 1px solid #ddd;
+  padding: 30px 0;
+}
+
+/* line 5, scss/_breadcrumb.scss */
+.breadcrumb {
+  background-color: transparent;
+}
+/* line 7, scss/_breadcrumb.scss */
+.breadcrumb > .active {
+  color: #aaa;
+}
+
+/* line 6, scss/_spaces.scss */
+.margintop0 {
+  margin-top: 0 !important;
+}
+
+/* line 7, scss/_spaces.scss */
+.margintop5 {
+  margin-top: 5px !important;
+}
+
+/* line 8, scss/_spaces.scss */
+.margintop10 {
+  margin-top: 10px !important;
+}
+
+/* line 9, scss/_spaces.scss */
+.margintop15 {
+  margin-top: 15px !important;
+}
+
+/* line 10, scss/_spaces.scss */
+.margintop20 {
+  margin-top: 20px !important;
+}
+
+/* line 11, scss/_spaces.scss */
+.margintop30 {
+  margin-top: 30px !important;
+}
+
+/* line 12, scss/_spaces.scss */
+.margintop40 {
+  margin-top: 40px !important;
+}
+
+/* line 13, scss/_spaces.scss */
+.margintop50 {
+  margin-top: 50px !important;
+}
+
+/* line 14, scss/_spaces.scss */
+.margintop60 {
+  margin-top: 60px !important;
+}
+
+/* line 15, scss/_spaces.scss */
+.margintop70 {
+  margin-top: 70px !important;
+}
+
+/* line 16, scss/_spaces.scss */
+.margintop80 {
+  margin-top: 80px !important;
+}
+
+/* line 17, scss/_spaces.scss */
+.margintop90 {
+  margin-top: 90px !important;
+}
+
+/* line 18, scss/_spaces.scss */
+.margintop100 {
+  margin-top: 100px !important;
+}
+
+/* line 20, scss/_spaces.scss */
+.margintop-1 {
+  margin-top: -1px !important;
+}
+
+/* line 21, scss/_spaces.scss */
+.margintop-2 {
+  margin-top: -2px !important;
+}
+
+/* line 22, scss/_spaces.scss */
+.margintop-3 {
+  margin-top: -3px !important;
+}
+
+/* line 23, scss/_spaces.scss */
+.margintop-4 {
+  margin-top: -4px !important;
+}
+
+/* line 24, scss/_spaces.scss */
+.margintop-5 {
+  margin-top: -5px !important;
+}
+
+/* line 25, scss/_spaces.scss */
+.margintop-10 {
+  margin-top: -10px !important;
+}
+
+/* line 26, scss/_spaces.scss */
+.margintop-20 {
+  margin-top: -20px !important;
+}
+
+/* line 27, scss/_spaces.scss */
+.margintop-30 {
+  margin-top: -30px !important;
+}
+
+/* line 29, scss/_spaces.scss */
+.marginbottom0 {
+  margin-bottom: 0 !important;
+}
+
+/* line 30, scss/_spaces.scss */
+.marginbottom5 {
+  margin-bottom: 5px !important;
+}
+
+/* line 31, scss/_spaces.scss */
+.marginbottom10 {
+  margin-bottom: 10px !important;
+}
+
+/* line 32, scss/_spaces.scss */
+.marginbottom15 {
+  margin-bottom: 15px !important;
+}
+
+/* line 33, scss/_spaces.scss */
+.marginbottom20 {
+  margin-bottom: 20px !important;
+}
+
+/* line 34, scss/_spaces.scss */
+.marginbottom30 {
+  margin-bottom: 30px !important;
+}
+
+/* line 35, scss/_spaces.scss */
+.marginbottom40 {
+  margin-bottom: 40px !important;
+}
+
+/* line 36, scss/_spaces.scss */
+.marginbottom50 {
+  margin-bottom: 50px !important;
+}
+
+/* line 37, scss/_spaces.scss */
+.marginbottom60 {
+  margin-bottom: 60px !important;
+}
+
+/* line 38, scss/_spaces.scss */
+.marginbottom70 {
+  margin-bottom: 70px !important;
+}
+
+/* line 39, scss/_spaces.scss */
+.marginbottom80 {
+  margin-bottom: 80px !important;
+}
+
+/* line 40, scss/_spaces.scss */
+.marginbottom90 {
+  margin-bottom: 90px !important;
+}
+
+/* line 41, scss/_spaces.scss */
+.marginbottom100 {
+  margin-bottom: 100px !important;
+}
+
+/* line 43, scss/_spaces.scss */
+.marginright0 {
+  margin-right: 0 !important;
+}
+
+/* line 44, scss/_spaces.scss */
+.marginright05 {
+  margin-right: 5px !important;
+}
+
+/* line 45, scss/_spaces.scss */
+.marginright10 {
+  margin-right: 10px !important;
+}
+
+/* line 46, scss/_spaces.scss */
+.marginright15 {
+  margin-right: 15px !important;
+}
+
+/* line 47, scss/_spaces.scss */
+.marginright40 {
+  margin-right: 40px !important;
+}
+
+/* line 49, scss/_spaces.scss */
+.marginleft0 {
+  margin-left: 0 !important;
+}
+
+/* line 50, scss/_spaces.scss */
+.marginleft05 {
+  margin-left: 5px !important;
+}
+
+/* line 51, scss/_spaces.scss */
+.marginleft10 {
+  margin-left: 10px !important;
+}
+
+/* line 59, scss/_spaces.scss */
+.paddingtop0 {
+  padding-top: 0 !important;
+}
+
+/* line 60, scss/_spaces.scss */
+.paddingtop5 {
+  padding-top: 5px !important;
+}
+
+/* line 61, scss/_spaces.scss */
+.paddingtop10 {
+  padding-top: 10px !important;
+}
+
+/* line 62, scss/_spaces.scss */
+.paddingtop15 {
+  padding-top: 15px !important;
+}
+
+/* line 63, scss/_spaces.scss */
+.paddingtop20 {
+  padding-top: 20px !important;
+}
+
+/* line 64, scss/_spaces.scss */
+.paddingtop30 {
+  padding-top: 30px !important;
+}
+
+/* line 65, scss/_spaces.scss */
+.paddingtop40 {
+  padding-top: 40px !important;
+}
+
+/* line 66, scss/_spaces.scss */
+.paddingtop50 {
+  padding-top: 50px !important;
+}
+
+/* line 67, scss/_spaces.scss */
+.paddingtop60 {
+  padding-top: 60px !important;
+}
+
+/* line 68, scss/_spaces.scss */
+.paddingtop70 {
+  padding-top: 70px !important;
+}
+
+/* line 69, scss/_spaces.scss */
+.paddingtop80 {
+  padding-top: 80px !important;
+}
+
+/* line 70, scss/_spaces.scss */
+.paddingtop90 {
+  padding-top: 90px !important;
+}
+
+/* line 71, scss/_spaces.scss */
+.paddingtop100 {
+  padding-top: 100px !important;
+}
+
+/* line 73, scss/_spaces.scss */
+.paddingbottom0 {
+  padding-bottom: 0 !important;
+}
+
+/* line 74, scss/_spaces.scss */
+.paddingbottom05 {
+  padding-bottom: 5px !important;
+}
+
+/* line 75, scss/_spaces.scss */
+.paddingbottom10 {
+  padding-bottom: 10px !important;
+}
+
+/* line 76, scss/_spaces.scss */
+.paddingbottom15 {
+  padding-bottom: 15px !important;
+}
+
+/* line 77, scss/_spaces.scss */
+.paddingbottom20 {
+  padding-bottom: 20px !important;
+}
+
+/* line 78, scss/_spaces.scss */
+.paddingbottom30 {
+  padding-bottom: 30px !important;
+}
+
+/* line 79, scss/_spaces.scss */
+.paddingbottom40 {
+  padding-bottom: 40px !important;
+}
+
+/* line 80, scss/_spaces.scss */
+.paddingbottom50 {
+  padding-bottom: 50px !important;
+}
+
+/* line 81, scss/_spaces.scss */
+.paddingbottom60 {
+  padding-bottom: 60px !important;
+}
+
+/* line 82, scss/_spaces.scss */
+.paddingbottom70 {
+  padding-bottom: 70px !important;
+}
+
+/* line 83, scss/_spaces.scss */
+.paddingbottom80 {
+  padding-bottom: 80px !important;
+}
+
+/* line 84, scss/_spaces.scss */
+.paddingbottom90 {
+  padding-bottom: 90px !important;
+}
+
+/* line 85, scss/_spaces.scss */
+.paddingbottom100 {
+  padding-bottom: 100px !important;
+}
+
+/* line 87, scss/_spaces.scss */
+.padding0 {
+  padding: 0 !important;
+}
+
+/* line 88, scss/_spaces.scss */
+.padding05 {
+  padding: 5px !important;
+}
+
+/* line 89, scss/_spaces.scss */
+.padding10 {
+  padding: 10px !important;
+}
+
+/* line 90, scss/_spaces.scss */
+.padding15 {
+  padding: 15px !important;
+}
+
+/* line 91, scss/_spaces.scss */
+.padding20 {
+  padding: 20px !important;
+}
+
+/* line 5, scss/_fonts.scss */
+.font12 {
+  font-size: 12px;
+}
+
+/* line 8, scss/_fonts.scss */
+.font13 {
+  font-size: 13px;
+}
+
+/* line 11, scss/_fonts.scss */
+.font15 {
+  font-size: 15px;
+}
+
+/* line 14, scss/_fonts.scss */
+.font16 {
+  font-size: 16px;
+}
+
+/* line 17, scss/_fonts.scss */
+.font17 {
+  font-size: 17px;
+}
+
+/* line 20, scss/_fonts.scss */
+.font18 {
+  font-size: 18px;
+}
+
+/* line 23, scss/_fonts.scss */
+.font19 {
+  font-size: 19px;
+}
+
+/* line 26, scss/_fonts.scss */
+.font20 {
+  font-size: 20px;
+}
+
+/* line 29, scss/_fonts.scss */
+.font21 {
+  font-size: 21px;
+}
+
+/* line 32, scss/_fonts.scss */
+.font22 {
+  font-size: 22px;
+}
+
+/* line 35, scss/_fonts.scss */
+.font23 {
+  font-size: 23px;
+}
+
+/* line 38, scss/_fonts.scss */
+.font24 {
+  font-size: 24px;
+}
+
+/* line 41, scss/_fonts.scss */
+.font25 {
+  font-size: 25px;
+}
+
+/* line 44, scss/_fonts.scss */
+.font26 {
+  font-size: 26px;
+}
+
+/* line 47, scss/_fonts.scss */
+.font27 {
+  font-size: 27px;
+}
+
+/* line 50, scss/_fonts.scss */
+.font28 {
+  font-size: 28px;
+}
+
+/* line 53, scss/_fonts.scss */
+.font29 {
+  font-size: 29px;
+}
+
+/* line 56, scss/_fonts.scss */
+.font30 {
+  font-size: 30px;
+}
+
+/* line 60, scss/_fonts.scss */
+.font78 {
+  font-size: 78px;
+  line-height: 1.1;
+}
+
+/* line 61, scss/_fonts.scss */
+.font72 {
+  font-size: 72px;
+  line-height: 1.1;
+}
+
+/* line 62, scss/_fonts.scss */
+.font52 {
+  font-size: 52px;
+  line-height: 1.1;
+}
+
+/* line 63, scss/_fonts.scss */
+.font48 {
+  font-size: 48px;
+  line-height: 1.1;
+}
+
+/* line 64, scss/_fonts.scss */
+.font42 {
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+/* line 65, scss/_fonts.scss */
+.font36 {
+  font-size: 36px;
+  line-height: 1.1;
+}
+
+/* line 66, scss/_fonts.scss */
+.font32 {
+  font-size: 32px;
+  line-height: 1.1;
+}
+
+/* line 67, scss/_fonts.scss */
+.font28 {
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+/* line 68, scss/_fonts.scss */
+.font26 {
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+/* line 69, scss/_fonts.scss */
+.font24 {
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+/* line 70, scss/_fonts.scss */
+.font20 {
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+/* line 71, scss/_fonts.scss */
+.font18 {
+  font-size: 18px;
+}
+
+/* line 72, scss/_fonts.scss */
+.font16 {
+  font-size: 16px;
+}
+
+/* line 73, scss/_fonts.scss */
+.font15 {
+  font-size: 15px;
+}
+
+/* line 74, scss/_fonts.scss */
+.font14 {
+  font-size: 14px;
+}
+
+/* line 75, scss/_fonts.scss */
+.font13 {
+  font-size: 13px;
+}
+
+/* line 76, scss/_fonts.scss */
+.font12 {
+  font-size: 12px;
+}
+
+/* line 77, scss/_fonts.scss */
+.font11 {
+  font-size: 11px;
+}
+
+/* line 78, scss/_fonts.scss */
+.font10 {
+  font-size: 10px;
+}
+
+/* line 79, scss/_fonts.scss */
+.font9 {
+  font-size: 9px;
+}
+
+/* line 5, scss/_buttons.scss */
+.btn {
+  font-size: 12px;
+  border: none;
+  border-radius: initial;
+  text-transform: uppercase;
+}
+
+/* line 11, scss/_buttons.scss */
+.btn-primary, .open > .dropdown-toggle.btn-primary {
+  color: #fff;
+  background-color: #000;
+}
+/* line 14, scss/_buttons.scss */
+.btn-primary:hover, .open > .dropdown-toggle.btn-primary:hover, .btn-primary:focus, .open > .dropdown-toggle.btn-primary:focus, .btn-primary:active, .open > .dropdown-toggle.btn-primary:active {
+  color: #fff;
+  background-color: #404040 !important;
+}
+
+/* line 19, scss/_buttons.scss */
+.btn-secondary {
+  font-size: 15px;
+  font-family: GothamMd;
+  color: #fff;
+  background-color: #B473B2;
+  border-color: #B473B2;
+}
+
+/* line 26, scss/_buttons.scss */
+.btn-subscription {
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  height: 28px;
+  width: 100px;
+  margin: -14px 0 0 -50px;
+  border-radius: initial;
+}
+
+/* line 35, scss/_buttons.scss */
+.btn-block {
+  font-family: GothamBd;
+  font-size: 16px;
+  padding: 16px 0px;
+}
+
+/* line 40, scss/_buttons.scss */
+.btn-block-sm {
+  padding: 6px 60px;
+}
+
+/* line 5, scss/_helpers.scss */
+.none {
+  display: none !important;
+}
+
+/* line 8, scss/_helpers.scss */
+.min-height-90 {
+  min-height: 90px;
+}
+
+/* line 11, scss/_helpers.scss */
+.no-limit-fluid {
+  max-width: none;
+}
+
+/* line 14, scss/_helpers.scss */
+.uppercase {
+  text-transform: uppercase;
+}
+
+/* line 17, scss/_helpers.scss */
+.inline {
+  display: inline-block;
+}
+
+/* line 20, scss/_helpers.scss */
+.relative {
+  position: relative;
+}
+
+/* line 23, scss/_helpers.scss */
+a {
+  color: #404040;
+  text-decoration: none;
+}
+/* line 26, scss/_helpers.scss */
+a:hover {
+  color: #333;
+}
+
+/* line 30, scss/_helpers.scss */
+a:-webkit-any-link {
+  text-decoration: none;
+}
+
+/* line 33, scss/_helpers.scss */
+.ellipsis {
+  width: 100%;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+/*COLORS*/
+/* Grays */
+/* line 9, scss/_colors.scss */
+.white {
+  color: #fff;
+}
+
+/* line 10, scss/_colors.scss */
+.black {
+  color: #000;
+}
+
+/* line 11, scss/_colors.scss */
+.gray0 {
+  color: #f9f9f9;
+}
+
+/* line 12, scss/_colors.scss */
+.gray1 {
+  color: #E9E9E9;
+}
+
+/* line 13, scss/_colors.scss */
+.gray2 {
+  color: #C7C7C7;
+}
+
+/* line 14, scss/_colors.scss */
+.gray3 {
+  color: #AFAFAF;
+}
+
+/* line 15, scss/_colors.scss */
+.gray4 {
+  color: #949494;
+}
+
+/* line 16, scss/_colors.scss */
+.gray5 {
+  color: #585858;
+}
+
+/* line 17, scss/_colors.scss */
+.gray6 {
+  color: #404040;
+}
+
+/* line 18, scss/_colors.scss */
+.gray7 {
+  color: #323232;
+}
+
+/* Colors */
+/* line 21, scss/_colors.scss */
+.orange {
+  color: #f2851e;
+}
+
+/* line 22, scss/_colors.scss */
+.cyan {
+  color: #5186FB;
+}
+
+/* line 23, scss/_colors.scss */
+.darkblue {
+  color: #031930;
+}
+
+/* line 24, scss/_colors.scss */
+.darkblue {
+  color: #192535;
+}
+
+/* line 25, scss/_colors.scss */
+.green {
+  color: #81CC47;
+}
+
+/* line 26, scss/_colors.scss */
+.blue {
+  color: #3042b3;
+}
+
+/* line 27, scss/_colors.scss */
+.violet {
+  color: #b977b6;
+}
+
+/* line 28, scss/_colors.scss */
+.seagreen {
+  color: #00b379;
+}
+
+/* line 29, scss/_colors.scss */
+.red {
+  color: #E61523;
+}
+
+/* line 30, scss/_colors.scss */
+.turquoise {
+  color: #00ccbe;
+}
+
+/* line 31, scss/_colors.scss */
+.yellow {
+  color: #f2851e;
+}
+
+/* line 32, scss/_colors.scss */
+.c-facebook {
+  color: #426AA9;
+}
+
+/* line 33, scss/_colors.scss */
+.c-twitter {
+  color: #4299FF;
+}
+
+/* line 34, scss/_colors.scss */
+.c-google {
+  color: #CC3B2A;
+}
+
+/* line 35, scss/_colors.scss */
+.c-linkedin {
+  color: #0180B3;
+}
+
+/* line 36, scss/_colors.scss */
+.c-tumblr {
+  color: #345270;
+}
+
+/* Background Grays */
+/* line 39, scss/_colors.scss */
+.bg-white {
+  background-color: #fff;
+}
+
+/* line 40, scss/_colors.scss */
+.bg-black {
+  background-color: #000;
+}
+
+/* line 41, scss/_colors.scss */
+.bg-gray0 {
+  background-color: #f9f9f9;
+}
+
+/* line 42, scss/_colors.scss */
+.bg-gray1 {
+  background-color: #E9E9E9;
+}
+
+/* line 43, scss/_colors.scss */
+.bg-gray2 {
+  background-color: #C7C7C7;
+}
+
+/* line 44, scss/_colors.scss */
+.bg-gray3 {
+  background-color: #AFAFAF;
+}
+
+/* line 45, scss/_colors.scss */
+.bg-gray4 {
+  background-color: #949494;
+}
+
+/* line 46, scss/_colors.scss */
+.bg-gray5 {
+  background-color: #585858;
+}
+
+/* line 47, scss/_colors.scss */
+.bg-gray6 {
+  background-color: #404040;
+}
+
+/* line 48, scss/_colors.scss */
+.bg-gray7 {
+  background-color: #323232;
+}
+
+/* line 49, scss/_colors.scss */
+.bg-gray8 {
+  background-color: #191919;
+}
+
+/* line 50, scss/_colors.scss */
+.bg-gray9 {
+  background-color: #0A0A0A;
+}
+
+/* Background Colors */
+/* line 53, scss/_colors.scss */
+.bg-orange {
+  background-color: #FF671B;
+}
+
+/* line 54, scss/_colors.scss */
+.bg-cyan {
+  background-color: #5186FB;
+}
+
+/* line 55, scss/_colors.scss */
+.bg-darkblue {
+  background-color: #031930;
+}
+
+/* line 56, scss/_colors.scss */
+.bg-green {
+  background-color: #81CC47;
+}
+
+/* line 57, scss/_colors.scss */
+.bg-blue {
+  background-color: #3042b3;
+}
+
+/* line 58, scss/_colors.scss */
+.bg-violet {
+  background-color: #b977b6;
+}
+
+/* line 59, scss/_colors.scss */
+.bg-seagreen {
+  background-color: #00b379;
+}
+
+/* line 60, scss/_colors.scss */
+.bg-red {
+  background-color: #E61523;
+}
+
+/* line 61, scss/_colors.scss */
+.bg-turquoise {
+  background-color: #00ccbe;
+}
+
+/* line 62, scss/_colors.scss */
+.bg-yellow {
+  background-color: #FFCF11;
+}
+
+/* line 63, scss/_colors.scss */
+.bg-violet {
+  background-color: #b977b6;
+}
+
+/* line 64, scss/_colors.scss */
+.bg-facebook {
+  background-color: #426AA9;
+}
+
+/* line 65, scss/_colors.scss */
+.bg-twitter {
+  background-color: #4299FF;
+}
+
+/* line 66, scss/_colors.scss */
+.bg-google {
+  background-color: #CC3B2A;
+}
+
+/* line 67, scss/_colors.scss */
+.bg-linkedin {
+  background-color: #0180B3;
+}
+
+/* line 68, scss/_colors.scss */
+.bg-tumblr {
+  background-color: #345270;
+}
+
+/* Colors Hovers */
+/* line 71, scss/_colors.scss */
+.violet:hover {
+  color: #905D8E;
+}
+
+/* Background Hovers */
+/* Background Hovers */
+/* line 75, scss/_colors.scss */
+.bg-facebook:hover {
+  background-color: #324E7B;
+}
+
+/* line 76, scss/_colors.scss */
+.bg-twitter:hover {
+  background-color: #367DD0;
+}
+
+/* line 77, scss/_colors.scss */
+.bg-tumblr:hover {
+  background-color: #213548;
+}
+
+/* line 78, scss/_colors.scss */
+.bg-gray7:hover {
+  background-color: #191919;
+}
+
+/* line 80, scss/_colors.scss */
+.whiteshadow {
+  text-shadow: 0 1px 0 #fff;
+}
+
+/* line 81, scss/_colors.scss */
+.blackshadow {
+  text-shadow: 0 1px 0 #000;
+}
+
+/* line 82, scss/_colors.scss */
+.box-shadow {
+  -webkit-box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  -moz-box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+@font-face {
+  font-family: 'BaskervilleRegular';
+  src: url("../fonts/BaskervilleMTStd-Regular.eot");
+  src: url("../fonts/BaskervilleMTStd-Regular.eot?#iefix") format("embedded-opentype"), url("../fonts/BaskervilleMTStd-Regular.woff") format("woff"), url("../fonts/BaskervilleMTStd-Regular.ttf") format("truetype"), url("../fonts/BaskervilleMTStd-Regular.svg#BaskervilleRegular") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+  unicode-range: U+0020-25CA;
+}
+
+@font-face {
+  font-family: 'Chunkfive';
+  src: url("../fonts/Chunkfive-webfont.eot");
+  src: url("../fonts/Chunkfive-webfont.eot?#iefix") format("embedded-opentype"), url("../fonts/Chunkfive-webfont.woff") format("woff"), url("../fonts/Chunkfive-webfont.ttf") format("truetype"), url("../fonts/Chunkfive-webfont.svg#Chunkfive") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-stretch: normal;
+}
+
+/* line 5, scss/_strap.scss */
+button, .btn {
+  font-family: 'Open Sans', sans-serif;
+  display: inline-block;
+  padding: 7px 28px 4px;
+  height: 40px;
+  margin-bottom: 0;
+  font-size: 17px;
+  font-weight: bold;
+  letter-spacing: 0.02em;
+  color: #585858;
+  background-color: #E9E9E9;
+  line-height: 1.42857143;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background-image: none;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  -webkit-border-radius: 0px;
+  -moz-border-radius: 0px;
+  border-radius: 0px;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+/* line 37, scss/_strap.scss */
+button:focus, button:active:focus, button.active:focus, .btn:focus, .btn:active:focus, .btn.active:focus {
+  box-shadow: 0;
+  outline: 0px auto -webkit-focus-ring-color;
+  outline-offset: 0px;
+  border-color: #666;
+  border-color: rgba(0, 0, 0, 0.8);
+}
+/* line 45, scss/_strap.scss */
+button:hover, button:focus, .btn:hover, .btn:focus {
+  color: #333;
+  text-decoration: none;
+  border-color: #999;
+  border-color: rgba(0, 0, 0, 0.55);
+}
+/* line 54, scss/_strap.scss */
+button.disabled, button[disabled], fieldset[disabled] button, .btn.disabled, .btn[disabled], fieldset[disabled] .btn {
+  background-color: #E9E9E9;
+  color: #fff;
+  border-color: transparent;
+}
+/* line 59, scss/_strap.scss */
+button .glyphicon, .btn .glyphicon {
+  line-height: 0;
+  font-size: 14px;
+}
+
+/* line 66, scss/_strap.scss */
+.btn-default, .open > .dropdown-toggle.btn-default {
+  background-color: transparent;
+  border: 2px solid #eee;
+  color: #eee;
+}
+/* line 72, scss/_strap.scss */
+.btn-default:focus, .open > .dropdown-toggle.btn-default:focus, .btn-default:active:focus, .btn-default.active:focus {
+  border-color: #FF671B;
+}
+/* line 77, scss/_strap.scss */
+.btn-default:hover, .open > .dropdown-toggle.btn-default:hover, .btn-default:focus, .open > .dropdown-toggle.btn-default:focus, .btn-default.active, .open > .active.dropdown-toggle.btn-default {
+  color: white;
+  border: solid 2px white;
+  background-color: transparent;
+}
+
+/* line 86, scss/_strap.scss */
+.btn-primary, .open > .dropdown-toggle.btn-primary {
+  color: #fff;
+  background-color: #FF671B;
+  border-color: transparent;
+}
+/* line 92, scss/_strap.scss */
+.btn-primary:hover, .open > .dropdown-toggle.btn-primary:hover, .btn-primary:focus, .open > .dropdown-toggle.btn-primary:focus, .btn-primary.active, .open > .active.dropdown-toggle.btn-primary {
+  color: #fff;
+  background-color: #FF5500;
+  border-color: transparent;
+}
+
+/* line 102, scss/_strap.scss */
+.btn-group button {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+/* line 104, scss/_strap.scss */
+.btn-group button:hover, .btn-group button:focus, .btn-group button:focus, .btn-group button:active:focus, .btn-group button.active:focus {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+/* line 108, scss/_strap.scss */
+.btn-group button.btn-default:focus, .btn-group button.btn-default:active:focus, .btn-group button.btn-default active:focus {
+  border-color: #FF671B;
+}
+/* line 111, scss/_strap.scss */
+.btn-group button.btn-default:hover, .btn-group button.btn-default:focus, .btn-group button.btn-default.active {
+  color: #333;
+  background-color: #fff;
+  border-color: #999;
+  border-color: rgba(0, 0, 0, 0.55);
+}
+/* line 120, scss/_strap.scss */
+.btn-group.open > .dropdown-toggle.btn {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+/* line 125, scss/_strap.scss */
+.btn-toolbar .btn-group button {
+  font-size: 14px;
+  font-family: HelveticaMd;
+}
+
+/* line 131, scss/_strap.scss */
+.dropdown-menu {
+  padding: 0;
+}
+/* line 133, scss/_strap.scss */
+.dropdown-menu > li > a {
+  padding: 8px 20px 5px;
+}
+/* line 136, scss/_strap.scss */
+.dropdown-menu .divider {
+  margin: 0;
+}
+
+/* line 141, scss/_strap.scss */
+.btn-xl {
+  height: 70px;
+  font-size: 36px;
+  border-radius: 0px;
+}
+/* line 145, scss/_strap.scss */
+.btn-xl .glyphicon {
+  font-size: 17px;
+}
+
+/* line 149, scss/_strap.scss */
+.btn-lg {
+  height: 50px;
+  font-size: 22px;
+}
+/* line 152, scss/_strap.scss */
+.btn-lg .glyphicon {
+  font-size: 17px;
+}
+
+/* line 156, scss/_strap.scss */
+.btn-sm {
+  height: 32px;
+  font-family: HelveticaMd;
+  font-size: 14px;
+  padding: 7px 14px 7px;
+}
+/* line 161, scss/_strap.scss */
+.btn-sm .glyphicon {
+  font-size: 12px;
+}
+
+/* line 165, scss/_strap.scss */
+.btn-xs {
+  height: 24px;
+  font-family: HelveticaMd;
+  font-size: 13px;
+  padding: 5px 7px 5px;
+  border-radius: 0px;
+}
+/* line 171, scss/_strap.scss */
+.btn-xs .glyphicon {
+  font-size: 10px;
+  top: 0px;
+}
+
+/* line 181, scss/_strap.scss */
+.bg-gray2 {
+  background-color: #f2f2f2;
+}
+
+/* line 184, scss/_strap.scss */
+.orange {
+  color: #f96332;
+}
+
+/* line 192, scss/_strap.scss */
+.clearmargin {
+  margin: 0;
+}
+
+/* line 193, scss/_strap.scss */
+.clearpadding {
+  padding: 0;
+}
+
+/* line 195, scss/_strap.scss */
+.margintop5 {
+  margin-top: 5px;
+}
+
+/* line 196, scss/_strap.scss */
+.margintop10 {
+  margin-top: 10px;
+}
+
+/* line 197, scss/_strap.scss */
+.margintop15 {
+  margin-top: 15px;
+}
+
+/* line 198, scss/_strap.scss */
+.margintop20 {
+  margin-top: 20px;
+}
+
+/* line 199, scss/_strap.scss */
+.margintop30 {
+  margin-top: 30px;
+}
+
+/* line 200, scss/_strap.scss */
+.margintop40 {
+  margin-top: 40px;
+}
+
+/* line 201, scss/_strap.scss */
+.margintop50 {
+  margin-top: 50px;
+}
+
+/* line 202, scss/_strap.scss */
+.margintop60 {
+  margin-top: 60px;
+}
+
+/* line 203, scss/_strap.scss */
+.margintop70 {
+  margin-top: 70px;
+}
+
+/* line 204, scss/_strap.scss */
+.margintop80 {
+  margin-top: 80px;
+}
+
+/* line 205, scss/_strap.scss */
+.margintop90 {
+  margin-top: 90px;
+}
+
+/* line 206, scss/_strap.scss */
+.margintop100 {
+  margin-top: 100px;
+}
+
+/* line 208, scss/_strap.scss */
+.margintop-5 {
+  margin-top: -5px;
+}
+
+/* line 209, scss/_strap.scss */
+.margintop-10 {
+  margin-top: -10px;
+}
+
+/* line 210, scss/_strap.scss */
+.margintop-20 {
+  margin-top: -20px;
+}
+
+/* line 211, scss/_strap.scss */
+.margintop-30 {
+  margin-top: -30px;
+}
+
+/* line 213, scss/_strap.scss */
+.marginbottom5 {
+  margin-bottom: 5px;
+}
+
+/* line 214, scss/_strap.scss */
+.marginbottom10 {
+  margin-bottom: 10px;
+}
+
+/* line 215, scss/_strap.scss */
+.marginbottom20 {
+  margin-bottom: 20px;
+}
+
+/* line 216, scss/_strap.scss */
+.marginbottom30 {
+  margin-bottom: 30px;
+}
+
+/* line 217, scss/_strap.scss */
+.marginbottom40 {
+  margin-bottom: 40px;
+}
+
+/* line 218, scss/_strap.scss */
+.marginbottom50 {
+  margin-bottom: 50px;
+}
+
+/* line 219, scss/_strap.scss */
+.marginbottom60 {
+  margin-bottom: 60px;
+}
+
+/* line 220, scss/_strap.scss */
+.marginbottom70 {
+  margin-bottom: 70px;
+}
+
+/* line 221, scss/_strap.scss */
+.marginbottom80 {
+  margin-bottom: 80px;
+}
+
+/* line 222, scss/_strap.scss */
+.marginbottom90 {
+  margin-bottom: 90px;
+}
+
+/* line 223, scss/_strap.scss */
+.marginbottom100 {
+  margin-bottom: 100px;
+}
+
+/* line 225, scss/_strap.scss */
+.paddingtop5 {
+  padding-top: 5px;
+}
+
+/* line 226, scss/_strap.scss */
+.paddingtop10 {
+  padding-top: 10px;
+}
+
+/* line 227, scss/_strap.scss */
+.paddingtop15 {
+  padding-top: 15px;
+}
+
+/* line 228, scss/_strap.scss */
+.paddingtop20 {
+  padding-top: 20px;
+}
+
+/* line 229, scss/_strap.scss */
+.paddingtop30 {
+  padding-top: 30px;
+}
+
+/* line 230, scss/_strap.scss */
+.paddingtop40 {
+  padding-top: 40px;
+}
+
+/* line 231, scss/_strap.scss */
+.paddingtop50 {
+  padding-top: 50px;
+}
+
+/* line 232, scss/_strap.scss */
+.paddingtop60 {
+  padding-top: 60px;
+}
+
+/* line 233, scss/_strap.scss */
+.paddingtop70 {
+  padding-top: 70px;
+}
+
+/* line 234, scss/_strap.scss */
+.paddingtop80 {
+  padding-top: 80px;
+}
+
+/* line 235, scss/_strap.scss */
+.paddingtop90 {
+  padding-top: 90px;
+}
+
+/* line 236, scss/_strap.scss */
+.paddingtop100 {
+  padding-top: 100px;
+}
+
+/* line 238, scss/_strap.scss */
+.divider {
+  border-top: 1px solid #DDD;
+  margin-bottom: 16px;
+  margin-top: 10px;
+}
+/* line 242, scss/_strap.scss */
+.divider.divider-alpha {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* line 247, scss/_strap.scss */
+.inline {
+  display: inline-block;
+}
+
+/* line 248, scss/_strap.scss */
+.clear {
+  clear: both;
+}
+
+/* line 253, scss/_strap.scss */
+.form-group {
+  height: 40px;
+  font-size: 16px;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+  line-height: 1.42857143;
+  color: #585858;
+  -webkit-border-radius: 0px;
+  -moz-border-radius: 0px;
+  border-radius: 0px;
+  webkit-box-shadow: none;
+  box-shadow: none;
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+/* line 272, scss/_strap.scss */
+.form-group input, .form-group textarea {
+  border: 1px solid #ccc;
+  height: 36px;
+  font-size: 15px;
+  padding: 2px 10px 1px;
+  display: block;
+  width: 100%;
+}
+/* line 281, scss/_strap.scss */
+.form-group input:hover, .form-group input:focus, .form-group input:visited, .form-group textarea:hover, .form-group textarea:focus, .form-group textarea:visited {
+  background-color: #fafafa;
+  border: 1px solid #ccc;
+  outline: 0;
+}
+/* line 287, scss/_strap.scss */
+.form-group textarea {
+  height: 70px;
+}
+/* line 290, scss/_strap.scss */
+.form-group:focus {
+  border-color: #FF671B;
+  color: #585858;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+/* line 296, scss/_strap.scss */
+.form-group.form-group-sm {
+  margin-bottom: 12px;
+  border-radius: 0px;
+  height: 32px;
+  font-size: 15px;
+}
+
+/* line 304, scss/_strap.scss */
+.block {
+  display: block;
+  width: 100%;
+}
+
+/* line 308, scss/_strap.scss */
+.none {
+  display: none;
+}
+
+/* line 311, scss/_strap.scss */
+.index-9 {
+  z-index: 9999;
+}
+
+/* line 6, scss/_slider.scss */
+.carousel-indicators li {
+  border: 1px solid transparent;
+  background-color: #eee;
+}
+/* line 12, scss/_slider.scss */
+.carousel-indicators li:active, .carousel-indicators li:hover, .carousel-indicators li:focus, .carousel-indicators li:visited {
+  background-color: #909090;
+  border: 1px solid transparent;
+}
+/* line 20, scss/_slider.scss */
+.carousel-indicators .active,
+.carousel-indicators .hover,
+.carousel-indicators .focus,
+.carousel-indicators .visited {
+  background-color: #909090;
+  border: 1px solid #909090;
+}
+
+/* line 6, scss/_animations.scss */
+.data .more-info {
+  -webkit-transform: scale(1, 0.1);
+  -moz-transform: scale(1, 0.1);
+  -o-transform: scale(1, 0.1);
+  -ms-transform: scale(1, 0.1);
+  transform: scale(1, 0.1);
+}
+
+/* line 17, scss/_animations.scss */
+.work-item:hover .more-info {
+  -webkit-transform: scale(1, 1);
+  -moz-transform: scale(1, 1);
+  -o-transform: scale(1, 1);
+  -ms-transform: scale(1, 1);
+  transform: scale(1, 1);
+}
+/* line 25, scss/_animations.scss */
+.work-item:hover .title,
+.work-item:hover .tags {
+  -webkit-transform: translate(0, 3em);
+  -moz-transform: translate(0, 3em);
+  -o-transform: translate(0, 3em);
+  -ms-transform: translate(0, 3em);
+  transform: translate(0, 3em);
+}
+
+/* line 35, scss/_animations.scss */
+.anm-grow {
+  animation-name: opacity, change, grow;
+  animation-duration: 300ms, 300ms, 300ms;
+  animation-delay: 1800ms, 2000ms, 2500ms;
+  animation-iteration-count: 1;
+  animation-direction: normal;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards;
+}
+
+@keyframes opacity {
+  /* line 47, scss/_animations.scss */
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes change {
+  /* line 52, scss/_animations.scss */
+  to {
+    right: 25%;
+    left: 25%;
+  }
+}
+
+@keyframes grow {
+  /* line 58, scss/_animations.scss */
+  from {
+    -webkit-transform: scale(0.28, 0.05);
+    transform: scale(0.28, 0.05);
+  }
+
+  /* line 62, scss/_animations.scss */
+  to {
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    font-size: 13px;
+  }
+}
+
+/* line 69, scss/_animations.scss */
+.animated-stars {
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-iteration-count: 1;
+  -webkit-animation-iteration-count: 1;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+  -webkit-animation-timing-function: ease-in-out;
+  animation-timing-function: ease-in-out;
+}
+
+/* line 81, scss/_animations.scss */
+.anm-stars,
+.anm-stars:hover {
+  -webkit-animation-name: anm-stars;
+  animation-name: anm-stars;
+}
+
+@-webkit-keyframes anm-stars {
+  /* line 86, scss/_animations.scss */
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(-2000px);
+  }
+
+  /* line 90, scss/_animations.scss */
+  60% {
+    opacity: 1;
+    -webkit-transform: translateY(30px);
+  }
+
+  /* line 94, scss/_animations.scss */
+  80% {
+    -webkit-transform: translateY(-5px);
+  }
+
+  /* line 97, scss/_animations.scss */
+  100% {
+    -webkit-transform: translateY(0);
+  }
+}
+
+@keyframes anm-stars {
+  /* line 102, scss/_animations.scss */
+  0% {
+    opacity: 0;
+    transform: translateY(-1000px);
+  }
+
+  /* line 106, scss/_animations.scss */
+  60% {
+    opacity: 1;
+    transform: translateY(30px);
+  }
+
+  /* line 110, scss/_animations.scss */
+  80% {
+    transform: translateY(-5px);
+  }
+
+  /* line 113, scss/_animations.scss */
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* line 117, scss/_animations.scss */
+.animated {
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-iteration-count: 1;
+  -webkit-animation-iteration-count: 1;
+  -webkit-animation-fill-mode: both;
+  animation-fill-mode: both;
+  -webkit-animation-timing-function: ease-in-out;
+  animation-timing-function: ease-in-out;
+}
+
+/* line 129, scss/_animations.scss */
+.bounce-down,
+.bounce-down:hover {
+  -webkit-animation-name: bounce-down;
+  animation-name: bounce-down;
+}
+
+@-webkit-keyframes bounce-down {
+  /* line 134, scss/_animations.scss */
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(-2000px);
+  }
+
+  /* line 138, scss/_animations.scss */
+  60% {
+    opacity: 1;
+    -webkit-transform: translateY(30px);
+  }
+
+  /* line 142, scss/_animations.scss */
+  80% {
+    -webkit-transform: translateY(-5px);
+  }
+
+  /* line 145, scss/_animations.scss */
+  100% {
+    -webkit-transform: translateY(0);
+  }
+}
+
+@keyframes bounce-down {
+  /* line 150, scss/_animations.scss */
+  0% {
+    opacity: 0;
+    transform: translateY(-1000px);
+  }
+
+  /* line 154, scss/_animations.scss */
+  60% {
+    opacity: 1;
+    transform: translateY(30px);
+  }
+
+  /* line 158, scss/_animations.scss */
+  80% {
+    transform: translateY(-5px);
+  }
+
+  /* line 161, scss/_animations.scss */
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* line 166, scss/_animations.scss */
+.animation-target-forth {
+  -webkit-animation: forth-back linear 1 both;
+  animation: forth-back linear 1 both;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  -webkit-animation-direction: normal;
+  /* Chrome, Safari, Opera */
+  animation-direction: normal;
+}
+
+@-webkit-keyframes forth-back {
+  /* line 177, scss/_animations.scss */
+  0% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    opacity: 0;
+  }
+
+  /* line 178, scss/_animations.scss */
+  3.2% {
+    -webkit-transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+    transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+  }
+
+  /* line 179, scss/_animations.scss */
+  4.3% {
+    -webkit-transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+    transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+  }
+
+  /* line 180, scss/_animations.scss */
+  6.41% {
+    -webkit-transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+    transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+  }
+
+  /* line 181, scss/_animations.scss */
+  8.61% {
+    -webkit-transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+    transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+  }
+
+  /* line 182, scss/_animations.scss */
+  12.71% {
+    -webkit-transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+    transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+  }
+
+  /* line 183, scss/_animations.scss */
+  12.91% {
+    -webkit-transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+    transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+  }
+
+  /* line 184, scss/_animations.scss */
+  17.22% {
+    -webkit-transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+    transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+  }
+
+  /* line 185, scss/_animations.scss */
+  18.92% {
+    -webkit-transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+    transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+  }
+
+  /* line 186, scss/_animations.scss */
+  25.23% {
+    -webkit-transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+    transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+  }
+
+  /* line 187, scss/_animations.scss */
+  28.33% {
+    -webkit-transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+    transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+  }
+
+  /* line 188, scss/_animations.scss */
+  31.43% {
+    -webkit-transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+    transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+  }
+
+  /* line 189, scss/_animations.scss */
+  39.44% {
+    -webkit-transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    opacity: 1;
+  }
+
+  /* line 190, scss/_animations.scss */
+  56.46% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+  }
+
+  /* line 191, scss/_animations.scss */
+  61.66% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+  }
+
+  /* line 192, scss/_animations.scss */
+  81.48% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+  }
+
+  /* line 193, scss/_animations.scss */
+  83.98% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+  }
+
+  /* line 194, scss/_animations.scss */
+  100% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    opacity: 1;
+  }
+}
+
+@keyframes forth-back {
+  /* line 198, scss/_animations.scss */
+  0% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    opacity: 0;
+  }
+
+  /* line 199, scss/_animations.scss */
+  3.2% {
+    -webkit-transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+    transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+  }
+
+  /* line 200, scss/_animations.scss */
+  4.3% {
+    -webkit-transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+    transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+  }
+
+  /* line 201, scss/_animations.scss */
+  6.41% {
+    -webkit-transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+    transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+  }
+
+  /* line 202, scss/_animations.scss */
+  8.61% {
+    -webkit-transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+    transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+  }
+
+  /* line 203, scss/_animations.scss */
+  12.71% {
+    -webkit-transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+    transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+  }
+
+  /* line 204, scss/_animations.scss */
+  12.91% {
+    -webkit-transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+    transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+  }
+
+  /* line 205, scss/_animations.scss */
+  17.22% {
+    -webkit-transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+    transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+  }
+
+  /* line 206, scss/_animations.scss */
+  18.92% {
+    -webkit-transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+    transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+  }
+
+  /* line 207, scss/_animations.scss */
+  25.23% {
+    -webkit-transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+    transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+  }
+
+  /* line 208, scss/_animations.scss */
+  28.33% {
+    -webkit-transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+    transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+  }
+
+  /* line 209, scss/_animations.scss */
+  31.43% {
+    -webkit-transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+    transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+  }
+
+  /* line 210, scss/_animations.scss */
+  39.44% {
+    -webkit-transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    opacity: 1;
+  }
+
+  /* line 211, scss/_animations.scss */
+  56.46% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+  }
+
+  /* line 212, scss/_animations.scss */
+  61.66% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+  }
+
+  /* line 213, scss/_animations.scss */
+  81.48% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+  }
+
+  /* line 214, scss/_animations.scss */
+  83.98% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+  }
+
+  /* line 215, scss/_animations.scss */
+  100% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    opacity: 1;
+  }
+}
+
+/* line 218, scss/_animations.scss */
+.animation-target-back {
+  -webkit-animation: back-forth linear 1 both;
+  animation: back-forth linear 1 both;
+  -webkit-animation-duration: 1s;
+  animation-duration: 1s;
+  animation-delay: 0s;
+  -webkit-animation-direction: reverse;
+  /* Chrome, Safari, Opera */
+  animation-direction: reverse;
+}
+
+@-webkit-keyframes back-forth {
+  /* line 229, scss/_animations.scss */
+  0% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    opacity: 0;
+  }
+
+  /* line 230, scss/_animations.scss */
+  3.2% {
+    -webkit-transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+    transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+  }
+
+  /* line 231, scss/_animations.scss */
+  4.3% {
+    -webkit-transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+    transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+  }
+
+  /* line 232, scss/_animations.scss */
+  6.41% {
+    -webkit-transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+    transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+  }
+
+  /* line 233, scss/_animations.scss */
+  8.61% {
+    -webkit-transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+    transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+  }
+
+  /* line 234, scss/_animations.scss */
+  12.71% {
+    -webkit-transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+    transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+  }
+
+  /* line 235, scss/_animations.scss */
+  12.91% {
+    -webkit-transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+    transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+  }
+
+  /* line 236, scss/_animations.scss */
+  17.22% {
+    -webkit-transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+    transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+  }
+
+  /* line 237, scss/_animations.scss */
+  18.92% {
+    -webkit-transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+    transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+  }
+
+  /* line 238, scss/_animations.scss */
+  25.23% {
+    -webkit-transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+    transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+  }
+
+  /* line 239, scss/_animations.scss */
+  28.33% {
+    -webkit-transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+    transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+  }
+
+  /* line 240, scss/_animations.scss */
+  31.43% {
+    -webkit-transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+    transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+  }
+
+  /* line 241, scss/_animations.scss */
+  39.44% {
+    -webkit-transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    opacity: 1;
+  }
+
+  /* line 242, scss/_animations.scss */
+  56.46% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+  }
+
+  /* line 243, scss/_animations.scss */
+  61.66% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+  }
+
+  /* line 244, scss/_animations.scss */
+  81.48% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+  }
+
+  /* line 245, scss/_animations.scss */
+  83.98% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+  }
+
+  /* line 246, scss/_animations.scss */
+  100% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    opacity: 1;
+  }
+}
+
+@keyframes back-forth {
+  /* line 250, scss/_animations.scss */
+  0% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -50, 0, 0, 1);
+    opacity: 0;
+  }
+
+  /* line 251, scss/_animations.scss */
+  3.2% {
+    -webkit-transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+    transform: matrix3d(1.133, 0, 0, 0, 0, 1.133, 0, 0, 0, 0, 1, 0, -10.872, 0, 0, 1);
+  }
+
+  /* line 252, scss/_animations.scss */
+  4.3% {
+    -webkit-transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+    transform: matrix3d(1.152, 0, 0, 0, 0, 1.152, 0, 0, 0, 0, 1, 0, 1.427, 0, 0, 1);
+  }
+
+  /* line 253, scss/_animations.scss */
+  6.41% {
+    -webkit-transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+    transform: matrix3d(1.165, 0, 0, 0, 0, 1.165, 0, 0, 0, 0, 1, 0, 21.718, 0, 0, 1);
+  }
+
+  /* line 254, scss/_animations.scss */
+  8.61% {
+    -webkit-transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+    transform: matrix3d(1.155, 0, 0, 0, 0, 1.155, 0, 0, 0, 0, 1, 0, 37.859, 0, 0, 1);
+  }
+
+  /* line 255, scss/_animations.scss */
+  12.71% {
+    -webkit-transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+    transform: matrix3d(1.106, 0, 0, 0, 0, 1.106, 0, 0, 0, 0, 1, 0, 54.772, 0, 0, 1);
+  }
+
+  /* line 256, scss/_animations.scss */
+  12.91% {
+    -webkit-transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+    transform: matrix3d(1.104, 0, 0, 0, 0, 1.104, 0, 0, 0, 0, 1, 0, 55.228, 0, 0, 1);
+  }
+
+  /* line 257, scss/_animations.scss */
+  17.22% {
+    -webkit-transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+    transform: matrix3d(1.051, 0, 0, 0, 0, 1.051, 0, 0, 0, 0, 1, 0, 59.333, 0, 0, 1);
+  }
+
+  /* line 258, scss/_animations.scss */
+  18.92% {
+    -webkit-transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+    transform: matrix3d(1.035, 0, 0, 0, 0, 1.035, 0, 0, 0, 0, 1, 0, 58.914, 0, 0, 1);
+  }
+
+  /* line 259, scss/_animations.scss */
+  25.23% {
+    -webkit-transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+    transform: matrix3d(0.999, 0, 0, 0, 0, 0.999, 0, 0, 0, 0, 1, 0, 54.22, 0, 0, 1);
+  }
+
+  /* line 260, scss/_animations.scss */
+  28.33% {
+    -webkit-transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+    transform: matrix3d(0.994, 0, 0, 0, 0, 0.994, 0, 0, 0, 0, 1, 0, 52.063, 0, 0, 1);
+  }
+
+  /* line 261, scss/_animations.scss */
+  31.43% {
+    -webkit-transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+    transform: matrix3d(0.992, 0, 0, 0, 0, 0.992, 0, 0, 0, 0, 1, 0, 50.578, 0, 0, 1);
+  }
+
+  /* line 262, scss/_animations.scss */
+  39.44% {
+    -webkit-transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    transform: matrix3d(0.996, 0, 0, 0, 0, 0.996, 0, 0, 0, 0, 1, 0, 49.377, 0, 0, 1);
+    opacity: 1;
+  }
+
+  /* line 263, scss/_animations.scss */
+  56.46% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.013, 0, 0, 1);
+  }
+
+  /* line 264, scss/_animations.scss */
+  61.66% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50.042, 0, 0, 1);
+  }
+
+  /* line 265, scss/_animations.scss */
+  81.48% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.998, 0, 0, 1);
+  }
+
+  /* line 266, scss/_animations.scss */
+  83.98% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 49.997, 0, 0, 1);
+  }
+
+  /* line 267, scss/_animations.scss */
+  100% {
+    -webkit-transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    transform: matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 50, 0, 0, 1);
+    opacity: 1;
+  }
+}
+
+/* line 5, scss/_transitions.scss */
+.data {
+  -webkit-transition: all .2s ease-out;
+  -moz-transition: all .2s ease-out;
+  -o-transition: all .2s ease-out;
+  -ms-transition: all .2s ease-out;
+  transition: all .2s ease-out;
+}
+
+/* line 14, scss/_transitions.scss */
+.title,
+.tag,
+.more-info {
+  -webkit-transition: all 0.4s ease-in-out;
+  -moz-transition: all 0.4s ease-in-out;
+  -o-transition: all 0.4s ease-in-out;
+  -ms-transition: all 0.4s ease-in-out;
+  transition: all 0.4s ease-in-out;
+  /*-webkit-transition-delay: 200ms;
+  -o-transition-delay: 200ms;
+  transition-delay: 200ms;*/
+}
+
+/* line 24, scss/_transitions.scss */
+.title {
+  -webkit-transition: all 0.3s ease-in-out;
+  -moz-transition: all 0.3s ease-in-out;
+  -o-transition: all 0.3s ease-in-out;
+  -ms-transition: all 0.3s ease-in-out;
+  transition: all 0.3s ease-in-out;
+}
+
+/* line 40, scss/_transitions.scss */
+.navbar a,
+.g-circle i,
+.mobile,
+.desktop,
+.fa-logo,
+.block-gray,
+.fa-long-arrow-left,
+.fa-long-arrow-right,
+.g-circle,
+.nav-list {
+  -webkit-transition: all 0.4s ease-in-out;
+  -moz-transition: all 0.4s ease-in-out;
+  -o-transition: all 0.4s ease-in-out;
+  -ms-transition: all 0.4s ease-in-out;
+  transition: all 0.4s ease-in-out;
+}
+
+/* line 51, scss/_transitions.scss */
+#sheet-05,
+#sheet-06,
+#brand-01,
+#brand-02,
+.angle-up {
+  -webkit-transition: all 0.7s ease-in-out;
+  -moz-transition: all 0.7s ease-in-out;
+  -o-transition: all 0.7s ease-in-out;
+  -ms-transition: all 0.7s ease-in-out;
+  transition: all 0.7s ease-in-out;
+}
+
+/* line 5, scss/_gmaps.scss */
+.mapCanvas {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+
+/* line 10, scss/_gmaps.scss */
+.mapContainer {
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  min-height: 100%;
+}
+
+/* line 16, scss/_gmaps.scss */
+.mapContainer div, .mapContainer ul {
+  float: left;
+}
+
+/* line 5, scss/_particles.scss */
+canvas {
+  display: block;
+  vertical-align: bottom;
+}
+
+/* ---- particles.js container ---- */
+/* line 10, scss/_particles.scss */
+#particles-js {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  background-image: url("");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+/* line 20, scss/_particles.scss */
+.js-count-particles {
+  font-size: 1.1em;
+}
+
+/* line 24, scss/_particles.scss */
+#stats,
+.count-particles {
+  -webkit-user-select: none;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+/* line 29, scss/_particles.scss */
+#stats {
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+  display: none;
+}
+
+/* line 34, scss/_particles.scss */
+.count-particles {
+  border-radius: 0 0 3px 3px;
+}
+
+/* line 37, scss/_particles.scss */
+.radius-determation {
+  position: absolute;
+  width: 96%;
+  height: 90%;
+  top: 4%;
+  right: 2%;
+  overflow: hidden;
+}
+
+/* line 45, scss/_particles.scss */
+.star-block {
+  background-color: #ff6f02;
+  position: absolute;
+}
+
+/* line 49, scss/_particles.scss */
+.star-s1 {
+  width: 10px;
+  height: 10px;
+}
+
+/* line 53, scss/_particles.scss */
+.star-s2 {
+  width: 14px;
+  height: 14px;
+}
+
+/* line 57, scss/_particles.scss */
+.star-s3 {
+  width: 16px;
+  height: 16px;
+}
+
+/* line 62, scss/_particles.scss */
+.star-p1 {
+  top: 23%;
+  left: 42.8%;
+}
+
+@media (min-width: 768px) {
+  /* line 69, scss/_particles.scss */
+  .radius-determation {
+    position: absolute;
+    width: 76%;
+    height: 20%;
+    top: 40%;
+    right: 13%;
+    overflow: hidden;
+  }
+}

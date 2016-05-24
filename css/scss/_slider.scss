@@ -1,0 +1,24 @@
+//
+// SLIDER
+// --------------------------------------------------
+
+.carousel-indicators{
+	li{
+   		border: 1px solid transparent;
+	    background-color: #eee;
+		&:active,
+		&:hover,
+		&:focus,
+		&:visited{
+		    background-color: #909090;
+	   		border: 1px solid transparent;
+		}
+	}
+	.active,
+	.hover,
+	.focus,
+	.visited{
+	    background-color: #909090;
+   		border: 1px solid #909090;
+	}
+}
