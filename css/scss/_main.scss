@@ -462,15 +462,15 @@ section#location {
 	    padding: 15px;
 	}
 	img {
-	    max-height: 55px;
+	    max-height: 40px;
 	    margin-left: 10px;
 	}
 	.social-block {
 	    float: right;
-        margin-top: 15px;
+        margin-top: 10px;
         a{
 		    i.fa {
-			    font-size: 1.7em;
+			    font-size: 2em;
 			    color: #fff;
 			    margin-right: 25px;
 			}
@@ -478,7 +478,7 @@ section#location {
         a:hover,
         a:active{
         	i{
-        		color: #39B6C1;
+        		color: #f2851e;
         	}
         }
 	}
