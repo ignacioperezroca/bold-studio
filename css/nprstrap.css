@@ -501,13 +501,13 @@ section#location {
 }
 /* line 464, scss/_main.scss */
 #footer img {
-  max-height: 40px;
-  margin-left: 10px;
+  max-height: 30px;
+  margin-left: 5px;
 }
 /* line 468, scss/_main.scss */
 #footer .social-block {
   float: right;
-  margin-top: 10px;
+  margin-top: 5px;
 }
 /* line 472, scss/_main.scss */
 #footer .social-block a i.fa {
