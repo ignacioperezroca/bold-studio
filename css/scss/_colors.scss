@@ -1,12 +1,15 @@
 
 /*COLORS*/
 
-//
+$primary: #27A1D3;
+$secondary: #404040;
+$primary-transparent: rgba(39,161,211,0.8);
+
 // Colors
 // -------------------------
 
 /* Grays */
-.white      {color: #fff;}
+.white      {color: #fff !important;}
 .black      {color: #000;}
 .gray0      {color: #f9f9f9;}
 .gray1      {color: #E9E9E9;}
@@ -85,5 +88,3 @@
     box-shadow: 0 1px 3px rgba(0,0,0,.25); 
 }
 
-
-$primary: #F7941E;
