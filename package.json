@@ -1,0 +1,8 @@
+{
+  "name": "bold-studio-www",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo 'static site ready'"
+  }
+}
