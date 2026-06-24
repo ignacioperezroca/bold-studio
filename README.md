@@ -6,28 +6,20 @@ Modernized static archive of Bold Studio's real work, rebuilt as a production-re
 
 Showcase the studio's original portfolio cases with a cleaner information architecture, stronger accessibility, and a Vercel-friendly static output.
 
-## Stack
+## Structure
 
-- HTML5
-- CSS3
-- No runtime JavaScript required
-
-## Local development
-
-Open `index.html` directly or serve the directory with any static server.
-
-## Build
-
-```bash
-npm run build
-```
-
-## Deployment
-
-Configured for Vercel static deployment.
+- `index.html` - home page
+- `case-*.html` - portfolio case studies
+- `contact.html` - contact page
+- `css/` - compiled stylesheets
+- `fonts/` - original brand fonts and icon fonts
+- `img/` - preserved artwork and photography
+- `js/` - legacy interaction scripts
+- `mail/` - contact form backend asset preserved for reference
 
 ## Notes
 
 - Preserves real project imagery and copy
-- Removes legacy jQuery/ScrollMagic dependencies from the live entrypoint
+- Keeps the original studio identity and portfolio content intact
 - Optimized for mobile and desktop layouts
+- Configured for Vercel static deployment
